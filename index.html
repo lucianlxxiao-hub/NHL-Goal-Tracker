@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NHL Goal Tracker — Real Games, Real Shot Locations</title>
+<meta name="description" content="Explore where every goal was scored from in real NHL games. Official NHL shot coordinates, embedded highlights, scorers, times, teams and shot details." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230b1421' stroke='%23e11d3c' stroke-width='3'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="puck" aria-hidden="true"></span>
+    <div class="brand-text">
+      <h1>NHL Goal Tracker</h1>
+      <p>Real games · official shot coordinates</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button type="button" class="btn ghost" id="btnCopy">Copy notes</button>
+    <button type="button" class="btn ghost" id="btnCsv">Export CSV</button>
+    <a class="btn ghost" id="btnNhl" href="https://www.nhl.com" target="_blank" rel="noopener">NHL gamecenter ↗</a>
+  </div>
+</header>
+
+<section class="card game-bar" aria-label="Real game browser">
+  <div class="game-bar-info">
+    <span class="kicker">Real NHL games</span>
+    <strong id="barDate">—</strong>
+    <span class="game-bar-count" id="barCount"></span>
+  </div>
+
+  <div class="game-switcher">
+    <button type="button" class="game-arrow" id="btnPrevGame" aria-label="Previous game">‹</button>
+    <label class="game-select-wrap">
+      <span class="sr-only">Select game</span>
+      <select id="gameSelect" aria-label="Select a real NHL game"></select>
+    </label>
+    <button type="button" class="game-arrow" id="btnNextGame" aria-label="Next game">›</button>
+  </div>
+
+  <div class="game-bar-meta">
+    <span class="data-badge"><span class="data-dot" aria-hidden="true"></span>NHL official data</span>
+    <span id="gameMeta">—</span>
+  </div>
+</section>
+
+<section class="matchup card" aria-label="Selected game">
+  <div class="team-block">
+    <span class="team-tag">Home</span>
+    <div class="team-line">
+      <span class="team-badge" id="homeBadge">—</span>
+      <span class="team-name" id="homeName">—</span>
+    </div>
+    <span class="team-stripe" id="homeStripe"></span>
+  </div>
+
+  <div class="score-block">
+    <div class="score-line">
+      <span id="scoreHome" class="score-num">0</span>
+      <span class="score-colon">:</span>
+      <span id="scoreAway" class="score-num">0</span>
+    </div>
+    <span class="final-label" id="finalLabel">FINAL</span>
+    <span class="score-date" id="scoreDate">—</span>
+  </div>
+
+  <div class="team-block align-right">
+    <span class="team-tag">Away</span>
+    <div class="team-line">
+      <span class="team-name" id="awayName">—</span>
+      <span class="team-badge" id="awayBadge">—</span>
+    </div>
+    <span class="team-stripe" id="awayStripe"></span>
+  </div>
+</section>
+
+<main class="layout">
+  <div class="main-col">
+    <section class="card rink-card">
+      <div class="card-head">
+        <h2>Shot map</h2>
+        <div class="rink-tools">
+          <label class="switch"><input type="checkbox" id="toggleLines" checked /><span>Shot lines</span></label>
+          <label class="switch"><input type="checkbox" id="toggleNumbers" checked /><span>Numbers</span></label>
+        </div>
+      </div>
+
+      <p class="rink-instruction">
+        <span class="shot-dot" aria-hidden="true"></span>
+        Official NHL coordinates, corrected to the rink's orientation. Select a marker for the actual goal highlight and scoring details.
+      </p>
+
+      <div class="rink-wrap" id="rinkWrap">
+        <svg id="rink" viewBox="-112 -57 224 114" role="img"
+             aria-label="To-scale NHL rink, 200 by 85 feet, showing where each goal in the selected game was shot from.">
+          <defs>
+            <linearGradient id="iceGrad" x1="0" y1="0" x2="0.85" y2="1">
+              <stop offset="0" stop-color="#fcfdff" />
+              <stop offset="0.55" stop-color="#f0f7fe" />
+              <stop offset="1" stop-color="#dcebf8" />
+            </linearGradient>
+            <filter id="markerShadow" x="-80%" y="-80%" width="260%" height="260%">
+              <feDropShadow dx="0" dy="0.6" stdDeviation="0.8" flood-color="#061120" flood-opacity="0.45" />
+            </filter>
+            <clipPath id="rinkClip">
+              <rect x="-100" y="-42.5" width="200" height="85" rx="28" ry="28" />
+            </clipPath>
+          </defs>
+
+          <!-- rink body -->
+          <rect x="-101" y="-43.5" width="202" height="87" rx="29" ry="29" fill="#060d18" opacity="0.6" />
+          <rect x="-100" y="-42.5" width="200" height="85" rx="28" ry="28" fill="url(#iceGrad)" />
+
+          <g clip-path="url(#rinkClip)">
+            <!-- goal-line trapezoids -->
+            <g fill="none" stroke="#c8102e" stroke-width="0.4" opacity="0.5">
+              <path d="M89 11 L100 14" /><path d="M89 -11 L100 -14" />
+              <path d="M-89 11 L-100 14" /><path d="M-89 -11 L-100 -14" />
+            </g>
+
+            <!-- center line + blue lines -->
+            <rect x="-0.5" y="-42.5" width="1" height="85" fill="#cf1035" opacity="0.9" />
+            <rect x="-25.5" y="-42.5" width="1" height="85" fill="#1b5ad0" opacity="0.92" />
+            <rect x="24.5" y="-42.5" width="1" height="85" fill="#1b5ad0" opacity="0.92" />
+
+            <!-- goal lines -->
+            <rect x="88.8" y="-42.5" width="0.55" height="85" fill="#cf1035" />
+            <rect x="-89.35" y="-42.5" width="0.55" height="85" fill="#cf1035" />
+
+            <!-- faceoff circles -->
+            <g fill="none" stroke="#cf1035" stroke-width="0.5" opacity="0.9">
+              <circle cx="0" cy="0" r="15" />
+              <circle cx="69" cy="22" r="15" />
+              <circle cx="69" cy="-22" r="15" />
+              <circle cx="-69" cy="22" r="15" />
+              <circle cx="-69" cy="-22" r="15" />
+            </g>
+
+            <!-- creases -->
+            <g fill="#b9e2fb" stroke="#cf1035" stroke-width="0.4">
+              <path d="M89 4 L86 4 Q84.4 4 84.4 2.4 L84.4 -2.4 Q84.4 -4 86 -4 L89 -4 Z" />
+              <path d="M-89 4 L-86 4 Q-84.4 4 -84.4 2.4 L-84.4 -2.4 Q-84.4 -4 -86 -4 L-89 -4 Z" />
+            </g>
+
+            <!-- goals -->
+            <g stroke="#cf1035" stroke-width="0.45" fill="rgba(255,255,255,0.4)">
+              <rect x="89" y="-3" width="2.8" height="6" />
+              <rect x="-91.8" y="-3" width="2.8" height="6" />
+            </g>
+            <g stroke="#cf1035" stroke-width="0.16" opacity="0.55" fill="none">
+              <path d="M90 -3 V3 M91 -3 V3 M92 -3 V3" />
+              <path d="M-90 -3 V3 M-91 -3 V3 M-92 -3 V3" />
+              <path d="M89 -1.5 H91.8 M89 0 H91.8 M89 1.5 H91.8" />
+              <path d="M-91.8 -1.5 H-89 M-91.8 0 H-89 M-91.8 1.5 H-89" />
+            </g>
+            <g fill="#cf1035">
+              <circle cx="89" cy="-3" r="0.55" /><circle cx="89" cy="3" r="0.55" />
+              <circle cx="-89" cy="-3" r="0.55" /><circle cx="-89" cy="3" r="0.55" />
+            </g>
+
+            <!-- faceoff + neutral zone dots -->
+            <g fill="#cf1035">
+              <circle cx="0" cy="0" r="1" />
+              <circle cx="69" cy="22" r="1" /><circle cx="69" cy="-22" r="1" />
+              <circle cx="-69" cy="22" r="1" /><circle cx="-69" cy="-22" r="1" />
+              <circle cx="20" cy="22" r="0.9" /><circle cx="20" cy="-22" r="0.9" />
+              <circle cx="-20" cy="22" r="0.9" /><circle cx="-20" cy="-22" r="0.9" />
+            </g>
+
+            <!-- hash marks -->
+            <g stroke="#cf1035" stroke-width="0.4" opacity="0.8">
+              <path d="M69 34.5 V37 M69 -34.5 V-37 M-69 34.5 V37 M-69 -34.5 V-37" />
+              <path d="M54 22 H56.5 M54 -22 H56.5 M-56.5 22 H-54 M-56.5 -22 H-54" />
+            </g>
+
+            <!-- referee's crease -->
+            <path d="M-10 42.5 A10 10 0 0 0 10 42.5" fill="rgba(207,16,53,0.07)" stroke="#cf1035" stroke-width="0.45" stroke-dasharray="1.4 1.1" />
+          </g>
+
+          <!-- boards -->
+          <rect x="-100" y="-42.5" width="200" height="85" rx="28" ry="28" fill="none" stroke="#f6fbff" stroke-width="1.5" />
+          <rect x="-100.9" y="-43.4" width="201.8" height="86.8" rx="28.9" ry="28.9" fill="none" stroke="#7fa3c6" stroke-width="0.4" opacity="0.5" />
+
+          <g id="lineLayer"></g>
+          <g id="markerLayer"></g>
+
+          <text x="0" y="-47" class="rink-label">200' × 85'</text>
+          <text x="-100" y="-47" class="rink-label small">◀ LEFT END</text>
+          <text x="100" y="-47" class="rink-label small" text-anchor="end">RIGHT END ▶</text>
+        </svg>
+
+        <div class="rink-empty" id="rinkEmpty" hidden>
+          <span class="rink-empty-puck" aria-hidden="true"></span>
+          No goals match these filters
+        </div>
+        <div class="tooltip" id="tooltip" hidden></div>
+      </div>
+
+      <div class="rink-footer">
+        <div class="stats">
+          <div class="stat">
+            <span>Goals shown</span>
+            <strong id="statGoals">0</strong>
+          </div>
+          <div class="stat">
+            <span>Avg. shot distance</span>
+            <strong id="statDist">–</strong>
+          </div>
+          <div class="stat">
+            <span>Busiest period</span>
+            <strong id="statPeriod">–</strong>
+          </div>
+        </div>
+        <div class="legend" id="legend"></div>
+      </div>
+    </section>
+
+    <section class="card insight-card">
+      <div class="card-head">
+        <h2>Scoring breakdown</h2>
+        <span class="insight-note">Full game</span>
+      </div>
+      <div class="insight-grid" id="insightGrid">
+        <div class="insight-block">
+          <h3>Goals by period</h3>
+          <div class="bars" id="periodBars"></div>
+        </div>
+        <div class="insight-block">
+          <h3>By strength</h3>
+          <div class="bars" id="strengthBars"></div>
+        </div>
+        <div class="insight-block">
+          <h3>Shot types</h3>
+          <div class="bars" id="typeBars"></div>
+        </div>
+        <div class="insight-block">
+          <h3>Team comparison</h3>
+          <div class="compare" id="teamCompare"></div>
+        </div>
+      </div>
+      <p class="insight-blank" id="insightBlank" hidden>No goals in this game.</p>
+    </section>
+  </div>
+
+  <aside class="side">
+    <section class="card log-card">
+      <div class="card-head">
+        <h2>Goal log <span class="count-badge" id="logCount">0</span></h2>
+        <div class="filters">
+          <div class="chip-group" id="sideFilters" role="group" aria-label="Filter by team">
+            <button type="button" class="chip is-active" data-side="all">All</button>
+            <button type="button" class="chip" data-side="home">Home</button>
+            <button type="button" class="chip" data-side="away">Away</button>
+          </div>
+          <select id="filterPeriod" aria-label="Filter by period">
+            <option value="all">All periods</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="log-list" id="logList"></div>
+    </section>
+  </aside>
+</main>
+
+<footer class="foot">
+  <span>Source: NHL official play-by-play (<a href="https://api-web.nhle.com" target="_blank" rel="noopener">api-web.nhle.com</a>) · coordinates in feet from center ice.</span>
+  <span id="footMeta">—</span>
+</footer>
+
+<dialog id="goalDialog" class="goal-dialog" aria-label="Goal details" tabindex="-1">
+  <div id="goalDialogBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
