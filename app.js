@@ -66,8 +66,23 @@
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
   const DATA = window.NHL_DATA || null;
-  const GAMES = DATA && Array.isArray(DATA.games) ? DATA.games : [];
+  const STATIC_GAMES = DATA && Array.isArray(DATA.games) ? DATA.games : [];
   const META = DATA && DATA.meta ? DATA.meta : { games: 0, goals: 0, date: '', generated: '' };
+
+  const LIVE_FEED_URL = 'https://raw.githubusercontent.com/lucianlxxiao-hub/NHL-Goal-Tracker/main/live.json';
+  const LIVE_POLL_MS = 30000;
+
+  let allGames = STATIC_GAMES.map((game) => ({ ...game, state: game.state || 'FINAL' }));
+  let liveMeta = null;
+  let liveInitialized = false;
+  let liveBusy = false;
+  let liveStatus = 'idle';
+  let lastLiveCheck = 0;
+  let pendingGameId = null;
+  let knownGoalIds = new Set();
+  let goalAlertQueue = [];
+  let currentGoalAlert = null;
+  let goalAlertTimer = 0;
 
   /* ------------------------------------------------------------------ */
   /* Helpers                                                            */
@@ -95,6 +110,27 @@
     const date = new Date(`${iso}T12:00:00`);
     if (Number.isNaN(date.getTime())) return iso;
     return date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function shortDate(iso) {
+    if (!iso) return '';
+    const date = new Date(`${iso}T12:00:00`);
+    if (Number.isNaN(date.getTime())) return iso;
+    return date.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  }
+
+  function timeAgo(iso) {
+    const then = new Date(iso).getTime();
+    if (!Number.isFinite(then)) return 'just now';
+    const seconds = Math.max(0, Math.round((Date.now() - then) / 1000));
+    if (seconds < 45) return 'just now';
+    if (seconds < 3600) return `${Math.round(seconds / 60)}m ago`;
+    if (seconds < 86400) return `${Math.round(seconds / 3600)}h ago`;
+    return `${Math.round(seconds / 86400)}d ago`;
+  }
+
+  function isLiveGame(game) {
+    return Boolean(game && game.state === 'LIVE');
   }
 
   function periodRank(period) {
@@ -202,6 +238,7 @@
   }
 
   function finalText(game) {
+    if (isLiveGame(game)) return 'Live';
     if (game.finalPeriod === 'OT') return 'Final / OT';
     if (game.finalPeriod === 'SO') return 'Final / SO';
     return 'Final';
@@ -225,7 +262,7 @@
   };
 
   function currentGame() {
-    return GAMES.find((game) => String(game.id) === String(state.gameId)) || null;
+    return allGames.find((game) => String(game.id) === String(state.gameId)) || null;
   }
 
   function teamOf(side, game = currentGame()) {
@@ -270,6 +307,10 @@
     gameSelect: $('#gameSelect'),
     btnPrevGame: $('#btnPrevGame'),
     btnNextGame: $('#btnNextGame'),
+    liveBadge: $('#liveBadge'),
+    liveBadgeText: $('#liveBadgeText'),
+    liveDot: $('#liveDot'),
+    btnLive: $('#btnLive'),
 
     homeBadge: $('#homeBadge'),
     awayBadge: $('#awayBadge'),
@@ -307,10 +348,18 @@
     teamCompare: $('#teamCompare'),
     insightGrid: $('#insightGrid'),
     insightBlank: $('#insightBlank'),
+    insightNote: $('#insightNote'),
 
     goalDialog: $('#goalDialog'),
     goalDialogBody: $('#goalDialogBody'),
     toast: $('#toast'),
+    goalAlert: $('#goalAlert'),
+    goalAlertCount: $('#goalAlertCount'),
+    goalAlertTeam: $('#goalAlertTeam'),
+    goalAlertScorer: $('#goalAlertScorer'),
+    goalAlertDetail: $('#goalAlertDetail'),
+    goalAlertView: $('#goalAlertView'),
+    goalAlertClose: $('#goalAlertClose'),
 
     btnCopy: $('#btnCopy'),
     btnCsv: $('#btnCsv'),
@@ -323,19 +372,24 @@
   /* ------------------------------------------------------------------ */
 
   function init() {
-    if (!GAMES.length) {
+    if (!allGames.length) {
       $('#logList').innerHTML = '<div class="empty-log"><strong>No game data found</strong>Run <code>python scripts/fetch-games.py</code> to build data.js.</div>';
       return;
     }
 
+    sortGames();
     buildGameSelect();
     bindEvents();
 
     const requested = String(params.get('game') || '');
-    const requestedGame = GAMES.find((game) => String(game.id) === requested);
-    const biggest = GAMES.reduce((best, game) => (game.goals.length > best.goals.length ? game : best), GAMES[0]);
+    const requestedGame = allGames.find((game) => String(game.id) === requested);
+    const biggest = allGames.reduce((best, game) => (game.goals.length > best.goals.length ? game : best), allGames[0]);
 
-    setGame((requestedGame || biggest).id);
+    pendingGameId = requested && !requestedGame ? requested : null;
+    setGame((requestedGame || biggest).id, { preservePending: true });
+    knownGoalIds = new Set(allGames.flatMap((game) => game.goals.map((goal) => goal.id)));
+    updateLiveBadge();
+    startLivePolling();
 
     let resizeTimer = 0;
     window.addEventListener('resize', () => {
@@ -344,18 +398,40 @@
     });
   }
 
-  function buildGameSelect() {
-    ui.gameSelect.innerHTML = GAMES.map((game) => {
-      const suffix = game.finalPeriod === 'OT' ? ' (OT)' : game.finalPeriod === 'SO' ? ' (SO)' : '';
-      const label = `${game.away.abbr} ${game.away.score} @ ${game.home.abbr} ${game.home.score}${suffix}`;
-      return `<option value="${game.id}">${escapeHtml(label)}</option>`;
-    }).join('');
+  function sortGames() {
+    allGames.sort((a, b) => {
+      const dateOrder = String(b.date || '').localeCompare(String(a.date || ''));
+      if (dateOrder !== 0) return dateOrder;
+      return String(a.startTimeUTC || '').localeCompare(String(b.startTimeUTC || ''));
+    });
   }
 
-  function setGame(id) {
-    const game = GAMES.find((candidate) => String(candidate.id) === String(id));
+  function buildGameSelect() {
+    const selected = String(state.gameId || ui.gameSelect.value || '');
+    ui.gameSelect.innerHTML = allGames
+      .map((game) => {
+        const awayScore = game.away.score == null ? 0 : game.away.score;
+        const homeScore = game.home.score == null ? 0 : game.home.score;
+        const suffix = game.finalPeriod === 'OT'
+          ? ' (OT)'
+          : game.finalPeriod === 'SO'
+            ? ' (SO)'
+            : '';
+        const live = isLiveGame(game) ? ' · LIVE' : '';
+        const label = `${game.away.abbr} ${awayScore} @ ${game.home.abbr} ${homeScore}${suffix} · ${shortDate(game.date)}${live}`;
+        return `<option value="${game.id}">${escapeHtml(label)}</option>`;
+      })
+      .join('');
+    if (selected && ui.gameSelect.querySelector(`option[value="${selected}"]`)) {
+      ui.gameSelect.value = selected;
+    }
+  }
+
+  function setGame(id, options = {}) {
+    const game = allGames.find((candidate) => String(candidate.id) === String(id));
     if (!game) return;
 
+    if (!options.preservePending) pendingGameId = null;
     state.gameId = game.id;
     state.filterSide = 'all';
     state.filterPeriod = 'all';
@@ -365,6 +441,7 @@
     hideTooltip();
     syncSideFilterUi();
     renderAll();
+    updateLiveBadge();
     updateLocation(game);
   }
 
@@ -399,12 +476,19 @@
   }
 
   function renderGameBar(game) {
-    ui.barDate.textContent = formatDate(META.date || game.date);
-    ui.barCount.textContent = `${META.games} games · ${META.goals} goals`;
-    ui.gameMeta.textContent = `${game.venue} · ${finalText(game)} · ${game.goals.length} goals`;
+    const totalGoals = allGames.reduce((sum, item) => sum + item.goals.length, 0);
+    const liveCount = allGames.filter(isLiveGame).length;
+    ui.barDate.textContent = formatDate(game.date);
+    ui.barCount.textContent = `${allGames.length} games · ${totalGoals} goals${liveCount ? ` · ${liveCount} live` : ''}`;
+    ui.gameMeta.textContent = `${game.venue} · ${isLiveGame(game) ? 'Live' : finalText(game)} · ${game.goals.length} goals`;
     ui.gameMeta.title = ui.gameMeta.textContent;
-    ui.footMeta.textContent = `${META.games} final games from ${formatDate(META.date)} · data pulled ${formatDate(META.generated)}`;
+    if (liveMeta) {
+      ui.footMeta.textContent = `Live feed checked ${timeAgo(new Date(lastLiveCheck || Date.now()).toISOString())} · ${allGames.length} games available · source: NHL official play-by-play`;
+    } else {
+      ui.footMeta.textContent = `${META.games} archive games from ${formatDate(META.date)} · data pulled ${formatDate(META.generated)}`;
+    }
     ui.btnNhl.href = `https://www.nhl.com/gamecenter/${game.id}`;
+    updateLiveJump();
   }
 
   function renderTeamTheme(game) {
@@ -435,9 +519,10 @@
   }
 
   function renderScore(game) {
-    ui.scoreHome.textContent = game.home.score;
-    ui.scoreAway.textContent = game.away.score;
+    ui.scoreHome.textContent = game.home.score == null ? 0 : game.home.score;
+    ui.scoreAway.textContent = game.away.score == null ? 0 : game.away.score;
     ui.finalLabel.textContent = finalText(game).toUpperCase();
+    ui.finalLabel.classList.toggle('is-live', isLiveGame(game));
     ui.scoreDate.textContent = formatDate(game.date);
   }
 
@@ -561,7 +646,9 @@
 
     ui.rinkEmpty.hidden = goals.length !== 0;
     ui.rinkEmpty.innerHTML = `<span class="rink-empty-puck" aria-hidden="true"></span>${
-      game.goals.length === 0 ? 'No goals in this game' : 'No goals match these filters'
+      game.goals.length === 0
+        ? (isLiveGame(game) ? 'No goals yet — game in progress' : 'No goals in this game')
+        : 'No goals match these filters'
     }`;
   }
 
@@ -576,8 +663,8 @@
     if (!goals.length) {
       ui.logList.innerHTML = `
         <div class="empty-log">
-          <strong>No goals match these filters</strong>
-          Pick another team or period, or choose a different game.
+          <strong>${game.goals.length === 0 && isLiveGame(game) ? 'No goals yet — game in progress' : 'No goals match these filters'}</strong>
+          ${game.goals.length === 0 && isLiveGame(game) ? 'The feed checks for new goals automatically.' : 'Pick another team or period, or choose a different game.'}
         </div>`;
       return;
     }
@@ -666,7 +753,13 @@
     const hasGoals = goals.length > 0;
     ui.insightGrid.hidden = !hasGoals;
     ui.insightBlank.hidden = hasGoals;
-    if (!hasGoals) return;
+    ui.insightNote.textContent = isLiveGame(game) ? 'Live · so far' : 'Full game';
+    if (!hasGoals) {
+      ui.insightBlank.textContent = isLiveGame(game)
+        ? 'No goals yet — this game is in progress.'
+        : 'No goals in this game.';
+      return;
+    }
 
     const home = teamOf('home', game);
     const away = teamOf('away', game);
@@ -1006,12 +1099,20 @@
     const numbers = goalNumberMap(game);
     const goals = chronoGoals(game);
     const suffix = game.finalPeriod === 'OT' ? ' (OT)' : game.finalPeriod === 'SO' ? ' (SO)' : '';
+    const awayScore = game.away.score == null ? 0 : game.away.score;
+    const homeScore = game.home.score == null ? 0 : game.home.score;
 
     const lines = [
-      `NHL SHOT MAP — ${game.away.abbr} ${game.away.score} @ ${game.home.abbr} ${game.home.score}${suffix}`,
+      `NHL SHOT MAP — ${game.away.abbr} ${awayScore} @ ${game.home.abbr} ${homeScore}${suffix}${isLiveGame(game) ? ' · LIVE' : ''}`,
       `${formatDate(game.date)} · ${game.venue} · ${finalText(game)}`,
       '',
     ];
+
+    if (!goals.length) {
+      lines.push(isLiveGame(game) ? 'No goals yet — game in progress.' : 'No goals in this game.');
+      lines.push('Source: NHL official play-by-play (api-web.nhle.com)');
+      return lines.join('\n');
+    }
 
     let currentPeriod = null;
     goals.forEach((goal) => {
@@ -1086,6 +1187,255 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* Live feed                                                          */
+  /* ------------------------------------------------------------------ */
+
+  function startLivePolling() {
+    window.setTimeout(() => pollLiveFeed(), 900);
+    window.setInterval(() => pollLiveFeed(), LIVE_POLL_MS);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) pollLiveFeed();
+    });
+    window.addEventListener('online', () => pollLiveFeed());
+  }
+
+  async function fetchLiveFeed() {
+    const urls = [
+      `${LIVE_FEED_URL}?t=${Date.now()}`,
+      `live.json?t=${Date.now()}`,
+    ];
+    let lastError = null;
+    for (const url of urls) {
+      try {
+        const response = await fetch(url, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return await response.json();
+      } catch (error) {
+        lastError = error;
+      }
+    }
+    throw lastError || new Error('Live feed unavailable');
+  }
+
+  async function pollLiveFeed(manual = false) {
+    if (liveBusy) return;
+    liveBusy = true;
+    setLiveState('checking');
+    try {
+      const feed = await fetchLiveFeed();
+      lastLiveCheck = Date.now();
+      const added = applyLiveFeed(feed);
+      setLiveState('ok');
+      if (manual) {
+        toast(added ? `${added} new goal${added === 1 ? '' : 's'} added` : 'Up to date — no new goals');
+      }
+    } catch (error) {
+      setLiveState('error');
+      if (manual) toast('Could not reach the live NHL feed right now.');
+    } finally {
+      liveBusy = false;
+    }
+  }
+
+  function applyLiveFeed(feed) {
+    if (!feed || !Array.isArray(feed.games)) return 0;
+
+    liveMeta = feed.meta || liveMeta;
+    const newGoals = [];
+    let changed = false;
+    const byId = new Map(allGames.map((game) => [String(game.id), game]));
+
+    feed.games.forEach((rawGame) => {
+      if (!rawGame || rawGame.id == null) return;
+      const incoming = {
+        ...rawGame,
+        state: rawGame.state || 'FINAL',
+        goals: Array.isArray(rawGame.goals) ? rawGame.goals : [],
+        home: { ...(rawGame.home || {}) },
+        away: { ...(rawGame.away || {}) },
+      };
+      incoming.home.score = incoming.home.score == null ? 0 : incoming.home.score;
+      incoming.away.score = incoming.away.score == null ? 0 : incoming.away.score;
+
+      const existing = byId.get(String(incoming.id));
+      if (!existing) {
+        allGames.push(incoming);
+        byId.set(String(incoming.id), incoming);
+        changed = true;
+        incoming.goals.forEach((goal) => {
+          if (knownGoalIds.has(goal.id)) return;
+          knownGoalIds.add(goal.id);
+          if (liveInitialized) newGoals.push({ goal, game: incoming });
+        });
+        return;
+      }
+
+      const goalIds = new Set(existing.goals.map((goal) => goal.id));
+      incoming.goals.forEach((goal) => {
+        if (goalIds.has(goal.id)) return;
+        existing.goals.push(goal);
+        goalIds.add(goal.id);
+        changed = true;
+        if (knownGoalIds.has(goal.id)) return;
+        knownGoalIds.add(goal.id);
+        if (liveInitialized) newGoals.push({ goal, game: existing });
+      });
+
+      if (existing.home.score !== incoming.home.score || existing.away.score !== incoming.away.score) {
+        existing.home.score = incoming.home.score;
+        existing.away.score = incoming.away.score;
+        changed = true;
+      }
+      if (existing.state !== incoming.state) {
+        existing.state = incoming.state;
+        changed = true;
+      }
+      if (existing.finalPeriod !== incoming.finalPeriod) {
+        existing.finalPeriod = incoming.finalPeriod;
+        changed = true;
+      }
+      if (incoming.venue && existing.venue !== incoming.venue) {
+        existing.venue = incoming.venue;
+        changed = true;
+      }
+      if (incoming.startTimeUTC && existing.startTimeUTC !== incoming.startTimeUTC) {
+        existing.startTimeUTC = incoming.startTimeUTC;
+        changed = true;
+      }
+    });
+
+    if (changed) {
+      sortGames();
+      buildGameSelect();
+      if (pendingGameId) {
+        const pending = allGames.find((game) => String(game.id) === String(pendingGameId));
+        if (pending) {
+          pendingGameId = null;
+          state.gameId = pending.id;
+          state.filterSide = 'all';
+          state.filterPeriod = 'all';
+          ui.gameSelect.value = String(pending.id);
+          updateLocation(pending);
+        }
+      }
+      renderAll();
+      hideTooltip();
+      highlightNewGoals(newGoals);
+    } else {
+      updateLiveBadge();
+    }
+
+    liveInitialized = true;
+    newGoals.forEach((item) => queueGoalAlert(item));
+    return newGoals.length;
+  }
+
+  function highlightNewGoals(items) {
+    const game = currentGame();
+    if (!game) return;
+    const currentIds = items
+      .filter((item) => String(item.game.id) === String(game.id))
+      .map((item) => item.goal.id);
+    currentIds.forEach((id) => {
+      pulseMarker(id);
+      const row = ui.logList.querySelector(`[data-id="${id}"]`);
+      if (!row) return;
+      row.classList.add('is-new');
+      window.setTimeout(() => row.classList.remove('is-new'), 5000);
+    });
+  }
+
+  function updateLiveJump() {
+    const liveGames = allGames.filter(isLiveGame);
+    ui.btnLive.hidden = liveGames.length === 0;
+    if (liveGames.length) {
+      ui.btnLive.textContent = liveGames.length === 1 ? 'Live now' : `${liveGames.length} live games`;
+      const pip = document.createElement('span');
+      pip.className = 'live-pip';
+      pip.setAttribute('aria-hidden', 'true');
+      ui.btnLive.prepend(pip);
+    }
+  }
+
+  function updateLiveBadge() {
+    const labels = {
+      idle: 'NHL official data',
+      checking: 'Checking NHL feed…',
+      ok: lastLiveCheck ? `LIVE FEED · ${timeAgo(new Date(lastLiveCheck).toISOString())}` : 'Live feed connected',
+      error: 'LIVE FEED OFFLINE',
+    };
+    ui.liveBadgeText.textContent = labels[liveStatus] || labels.idle;
+    ui.liveBadge.classList.toggle('is-ok', liveStatus === 'ok');
+    ui.liveBadge.classList.toggle('is-error', liveStatus === 'error');
+    ui.liveBadge.classList.toggle('is-checking', liveStatus === 'checking');
+    ui.liveBadge.title = liveStatus === 'error'
+      ? 'Live feed unavailable — click to retry'
+      : 'Click to check for new NHL goals now';
+    updateLiveJump();
+  }
+
+  function setLiveState(status) {
+    liveStatus = status;
+    updateLiveBadge();
+  }
+
+  function queueGoalAlert(item) {
+    goalAlertQueue.push(item);
+    if (!currentGoalAlert) showNextGoalAlert();
+  }
+
+  function showNextGoalAlert() {
+    if (!goalAlertQueue.length) {
+      currentGoalAlert = null;
+      return;
+    }
+
+    currentGoalAlert = goalAlertQueue.shift();
+    const { game, goal } = currentGoalAlert;
+    const team = teamOf(goal.side, game);
+    const awayScore = game.away.score == null ? 0 : game.away.score;
+    const homeScore = game.home.score == null ? 0 : game.home.score;
+    const after = goal.scoreAfter || { away: awayScore, home: homeScore };
+    const score = `${game.home.abbr} ${after.home}–${after.away} ${game.away.abbr}`;
+
+    ui.goalAlertTeam.textContent = team.abbr;
+    ui.goalAlertTeam.style.background = team.color;
+    ui.goalAlertTeam.style.color = textOn(team.color);
+    ui.goalAlertScorer.textContent = `${goal.scorer.number ? '#' + goal.scorer.number + ' ' : ''}${goal.scorer.name}`;
+    ui.goalAlertDetail.textContent = `${PERIOD_LABEL[goal.period] || goal.period} ${goal.clock} · ${goal.strength} · ${score}`;
+    ui.goalAlertCount.textContent = goalAlertQueue.length ? `+${goalAlertQueue.length}` : '';
+    ui.goalAlert.hidden = false;
+    requestAnimationFrame(() => ui.goalAlert.classList.add('is-visible'));
+
+    window.clearTimeout(goalAlertTimer);
+    goalAlertTimer = window.setTimeout(dismissGoalAlert, 12000);
+  }
+
+  function dismissGoalAlert() {
+    window.clearTimeout(goalAlertTimer);
+    ui.goalAlert.classList.remove('is-visible');
+    window.setTimeout(() => {
+      ui.goalAlert.hidden = true;
+      currentGoalAlert = null;
+      if (goalAlertQueue.length) showNextGoalAlert();
+    }, 220);
+  }
+
+  function viewCurrentGoalAlert() {
+    const item = currentGoalAlert;
+    if (!item) return;
+    window.clearTimeout(goalAlertTimer);
+    ui.goalAlert.classList.remove('is-visible');
+    window.setTimeout(() => {
+      ui.goalAlert.hidden = true;
+      currentGoalAlert = null;
+      setGame(item.game.id);
+      openGoal(item.goal.id);
+      if (goalAlertQueue.length) window.setTimeout(showNextGoalAlert, 300);
+    }, 120);
+  }
+
+  /* ------------------------------------------------------------------ */
   /* Events                                                             */
   /* ------------------------------------------------------------------ */
 
@@ -1093,14 +1443,23 @@
     ui.gameSelect.addEventListener('change', () => setGame(ui.gameSelect.value));
 
     ui.btnPrevGame.addEventListener('click', () => {
-      const index = GAMES.findIndex((game) => String(game.id) === String(state.gameId));
-      setGame(GAMES[(index - 1 + GAMES.length) % GAMES.length].id);
+      const index = allGames.findIndex((game) => String(game.id) === String(state.gameId));
+      setGame(allGames[(index - 1 + allGames.length) % allGames.length].id);
     });
 
     ui.btnNextGame.addEventListener('click', () => {
-      const index = GAMES.findIndex((game) => String(game.id) === String(state.gameId));
-      setGame(GAMES[(index + 1) % GAMES.length].id);
+      const index = allGames.findIndex((game) => String(game.id) === String(state.gameId));
+      setGame(allGames[(index + 1) % allGames.length].id);
     });
+
+    ui.liveBadge.addEventListener('click', () => pollLiveFeed(true));
+    ui.btnLive.addEventListener('click', () => {
+      const liveGame = allGames.find(isLiveGame);
+      if (liveGame) setGame(liveGame.id);
+    });
+
+    ui.goalAlertView.addEventListener('click', viewCurrentGoalAlert);
+    ui.goalAlertClose.addEventListener('click', dismissGoalAlert);
 
     ui.toggleLines.addEventListener('change', renderMarkers);
     ui.toggleNumbers.addEventListener('change', renderMarkers);

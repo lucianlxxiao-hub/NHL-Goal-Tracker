@@ -40,6 +40,53 @@ python -m http.server 8080
 # http://localhost:8080
 ```
 
+## Public site
+
+The site is set up for **GitHub Pages** at:
+
+**https://lucianlxxiao-hub.github.io/NHL-Goal-Tracker/**
+
+Two GitHub Actions workflows keep it running:
+
+- `.github/workflows/pages.yml` builds and deploys the static site.
+- `.github/workflows/live.yml` fetches today's and yesterday's games every 5 minutes,
+  rebuilds `live.json`, and commits it.
+
+If Pages is not active yet, open the repository's **Settings → Pages** and set the
+source to **GitHub Actions**. The deploy workflow also attempts to enable Pages
+automatically.
+
+## Live goals and new games
+
+The site is static, but it does not settle for the baked showcase data:
+
+1. Every 5 minutes, GitHub Actions runs `python scripts/fetch-games.py --live`.
+   That script pulls the scoreboard and play-by-play for today and yesterday from
+   the NHL API and writes `live.json`.
+2. Every open page polls the feed every 30 seconds (and immediately when the tab is
+   focused again).
+3. New games are added to the game selector automatically.
+4. New goals trigger a **New goal** pop-up with the scorer, team, period/clock and
+   score, plus a **View it on the shot map** button.
+5. Live games show a pulsing **LIVE** scoreboard badge; clicking the green feed badge
+   checks for updates immediately.
+
+The direct NHL API does not send CORS headers, so a static site cannot call it from
+the browser. The scheduled Action is the public, no-server way around that. Feed
+updates are therefore near-live (roughly 5–10 minutes, depending on GitHub's
+scheduler), not frame-by-frame. For true second-by-second updates, point
+`LIVE_FEED_URL` in `app.js` at a small proxy/serverless function that forwards the
+NHL play-by-play.
+
+`live.json` is also committed so local development works even before the first
+Action run. When opened from `file://`, the page uses the same-origin `live.json`
+fallback.
+
+## Design
+
+The interface uses a **pitch-black** background with **Georgia** typography and a
+red/ice accent palette.
+
 ## What is shown
 
 - Every goal as a numbered marker on an NHL-dimension rink (200 × 85 ft)
@@ -103,10 +150,13 @@ network access or API keys.
 ## Files
 
 - `index.html` — page shell and rink SVG
-- `styles.css` — broadcast-style theme and responsive layout
-- `app.js` — game browser, rink rendering, goal cards, filters and exports
-- `data.js` — generated real-game dataset (11 games, 80 goals)
-- `scripts/fetch-games.py` — reproducible NHL API data builder
+- `styles.css` — pitch-black Georgia theme and responsive layout
+- `app.js` — game browser, rink rendering, goal cards, live-feed polling and alerts
+- `data.js` — generated historical dataset (11 games, 80 goals)
+- `live.json` — generated near-live feed of today's and yesterday's games
+- `scripts/fetch-games.py` — reproducible NHL API data builder (`--live` for the feed)
+- `.github/workflows/pages.yml` — public GitHub Pages deployment
+- `.github/workflows/live.yml` — scheduled live-feed refresh
 - `README.md`
 
 Data and highlights belong to the NHL. Built for a shot-map demonstration.

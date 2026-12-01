@@ -43,7 +43,15 @@
   </div>
 
   <div class="game-bar-meta">
-    <span class="data-badge"><span class="data-dot" aria-hidden="true"></span>NHL official data</span>
+    <div class="game-bar-badges">
+      <button type="button" class="data-badge" id="liveBadge" title="Check for new NHL goals now">
+        <span class="data-dot" id="liveDot" aria-hidden="true"></span>
+        <span id="liveBadgeText">NHL official data</span>
+      </button>
+      <button type="button" class="live-jump" id="btnLive" hidden>
+        <span class="live-pip" aria-hidden="true"></span> Live now
+      </button>
+    </div>
     <span id="gameMeta">—</span>
   </div>
 </section>
@@ -222,7 +230,7 @@
     <section class="card insight-card">
       <div class="card-head">
         <h2>Scoring breakdown</h2>
-        <span class="insight-note">Full game</span>
+        <span class="insight-note" id="insightNote">Full game</span>
       </div>
       <div class="insight-grid" id="insightGrid">
         <div class="insight-block">
@@ -277,6 +285,21 @@
 </dialog>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="goal-alert" id="goalAlert" role="alert" aria-live="assertive" hidden>
+  <div class="goal-alert-head">
+    <span class="goal-alert-kicker"><span class="live-pip" aria-hidden="true"></span> New goal <span id="goalAlertCount"></span></span>
+    <button type="button" class="goal-alert-close" id="goalAlertClose" aria-label="Dismiss goal alert">×</button>
+  </div>
+  <div class="goal-alert-body">
+    <span class="goal-alert-team" id="goalAlertTeam">—</span>
+    <div class="goal-alert-copy">
+      <strong id="goalAlertScorer">—</strong>
+      <span id="goalAlertDetail">—</span>
+    </div>
+  </div>
+  <button type="button" class="goal-alert-view" id="goalAlertView">View it on the shot map →</button>
+</div>
 
 <script src="data.js"></script>
 <script src="app.js"></script>

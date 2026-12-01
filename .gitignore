@@ -1,4 +1,5 @@
 # Python
+.opencode/
 __pycache__/
 *.py[cod]
 .venv/
@@ -12,3 +13,6 @@ desktop.ini
 # Editors
 .vscode/
 .idea/
+
+# Local previews
+_*-preview.html

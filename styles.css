@@ -18,22 +18,23 @@
 }
 
 :root {
-  --bg: #060c15;
-  --panel: #0e1928;
-  --panel-2: #0a1322;
-  --panel-3: #111f33;
-  --line: #1d2f47;
-  --line-soft: #16253a;
-  --text: #eaf2fb;
-  --muted: #8ea4bf;
-  --muted-soft: #6c829d;
-  --accent: #e11d3c;
-  --accent-soft: #ff5470;
-  --ice: #eaf5ff;
-  --home: #e11d3c;
+  --bg: #000000;
+  --panel: #0a0908;
+  --panel-2: #050504;
+  --panel-3: #141210;
+  --line: #2a2621;
+  --line-soft: #1b1916;
+  --text: #f2ede3;
+  --muted: #b1a89b;
+  --muted-soft: #8d8376;
+  --accent: #d41437;
+  --accent-soft: #ff4f68;
+  --ice: #f6f1e7;
+  --home: #d41437;
   --away: #3b82f6;
   --radius: 16px;
-  --shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.8);
+  --font-body: Georgia, "Times New Roman", Times, serif;
 }
 
 html {
@@ -44,13 +45,13 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(1200px 600px at 15% -10%, rgba(29, 78, 137, 0.35), transparent 60%),
-    radial-gradient(900px 500px at 90% 0%, rgba(160, 18, 44, 0.18), transparent 65%),
-    var(--bg);
+    radial-gradient(1100px 620px at 15% -12%, rgba(130, 22, 36, 0.22), transparent 62%),
+    radial-gradient(900px 520px at 90% -8%, rgba(255, 255, 255, 0.07), transparent 66%),
+    #000000;
   color: var(--text);
-  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
-  line-height: 1.45;
+  line-height: 1.5;
   padding: 18px clamp(14px, 3vw, 38px) 30px;
   overflow-x: hidden;
 }
@@ -2114,4 +2115,475 @@ a.btn {
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
+}
+/* ---------------------------------------------------------------- */
+/* Pitch-black + Georgia editorial theme                             */
+/* ---------------------------------------------------------------- */
+
+body,
+body * {
+  font-family: var(--font-body) !important;
+}
+
+body {
+  background:
+    radial-gradient(1100px 620px at 15% -12%, rgba(130, 22, 36, 0.22), transparent 62%),
+    radial-gradient(900px 520px at 90% -8%, rgba(255, 255, 255, 0.07), transparent 66%),
+    #000;
+}
+
+.bg-glow {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+}
+
+.card {
+  background: linear-gradient(180deg, #0b0a08, #050504);
+  border-color: #27231e;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.82);
+}
+
+.btn {
+  background: #12110f;
+  border-color: #302b25;
+}
+
+.btn:hover {
+  background: #1c1915;
+  border-color: #464038;
+}
+
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.btn.primary {
+  background: linear-gradient(180deg, #e02a48, #b30c2a);
+  border-color: #ef4c66;
+  box-shadow: 0 6px 18px rgba(190, 16, 42, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.btn.primary:hover {
+  background: linear-gradient(180deg, #f23b57, #c6112f);
+}
+
+.game-arrow {
+  background: #0b0a08;
+  border-color: #2c2822;
+}
+
+.game-arrow:hover {
+  background: #1d1a16;
+  border-color: #494239;
+}
+
+.game-select-wrap select,
+.filters select,
+.chip-group,
+.net-toggle {
+  background-color: #070605;
+  border-color: #2b2721;
+  color: var(--text);
+}
+
+.chip.is-active,
+.net-btn.is-active {
+  background: #2b2620;
+  color: #fff;
+}
+
+.switch input {
+  background: #1c1916;
+  border-color: #3a342d;
+}
+
+.switch input:checked {
+  background: rgba(212, 20, 55, 0.82);
+  border-color: #f0506a;
+}
+
+.stats .stat {
+  background: rgba(255, 255, 255, 0.025);
+  border-color: #211e1a;
+}
+
+.rink-wrap {
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(255, 255, 255, 0.05), transparent 72%),
+    #040403;
+  border-color: #24201b;
+}
+
+.rink-label {
+  fill: #8a8175;
+}
+
+.rink-label.small {
+  fill: #6e665b;
+}
+
+.rink-empty {
+  background: rgba(4, 4, 3, 0.92);
+  border-color: #3a342d;
+  color: #d8d0c3;
+}
+
+.tooltip {
+  background: rgba(6, 6, 5, 0.98);
+  border-color: #3a342d;
+}
+
+.tooltip::after {
+  background: rgba(6, 6, 5, 0.98);
+  border-right-color: #3a342d;
+  border-bottom-color: #3a342d;
+}
+
+.tooltip.below::after {
+  border-color: #3a342d;
+}
+
+.tt-note {
+  border-top-color: #2c2822;
+  color: #d4c9ba;
+}
+
+.log-row {
+  background: rgba(255, 255, 255, 0.018);
+  border-color: #201d19;
+}
+
+.log-row:hover {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: #3b352d;
+}
+
+.log-row.is-new {
+  animation: rowFlash 1.3s ease-out 1;
+}
+
+.bar-fill {
+  background: linear-gradient(90deg, #7e1323, #d41437);
+}
+
+.bar-track {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.compare-head,
+.compare-row {
+  border-color: #211e1a;
+}
+
+.goal-dialog {
+  background: linear-gradient(180deg, #12100d, #050504);
+  border-color: #3c352c;
+}
+
+.dlg-head,
+.dlg-actions,
+.dlg-source {
+  border-color: #27221c;
+}
+
+.dlg-video-block {
+  border-color: #332d26;
+  background: #000;
+}
+
+.dlg-video-head {
+  border-bottom-color: #27221c;
+}
+
+.dlg-actions .btn {
+  background: #12110f;
+  border-color: #302b25;
+}
+
+.toast {
+  color: #0a0908;
+}
+
+.foot a {
+  color: #b5a998;
+}
+
+/* live + goal alert UI */
+.game-bar-badges {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.data-badge {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid rgba(80, 190, 145, 0.3);
+  background: rgba(80, 190, 145, 0.08);
+  color: #a9d8bf;
+}
+
+.data-badge:hover {
+  background: rgba(80, 190, 145, 0.14);
+}
+
+.data-badge.is-error {
+  border-color: rgba(212, 20, 55, 0.4);
+  background: rgba(212, 20, 55, 0.1);
+  color: #ff9aa8;
+}
+
+.data-badge.is-error .data-dot {
+  background: #ff4f68;
+  box-shadow: 0 0 7px rgba(255, 79, 104, 0.85);
+}
+
+.data-badge.is-checking .data-dot {
+  background: #d9b36a;
+  box-shadow: 0 0 7px rgba(217, 179, 106, 0.8);
+}
+
+.live-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: inherit;
+  font-size: 0.57rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffbdc6;
+  background: rgba(212, 20, 55, 0.12);
+  border: 1px solid rgba(212, 20, 55, 0.42);
+  border-radius: 999px;
+  padding: 3px 9px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.live-jump[hidden] {
+  display: none;
+}
+
+.live-jump:hover {
+  background: rgba(212, 20, 55, 0.22);
+}
+
+.live-pip {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff2d55;
+  box-shadow: 0 0 8px rgba(255, 45, 85, 0.95);
+  animation: livePulse 1.35s ease-in-out infinite;
+  flex: none;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.72); }
+}
+
+.final-label.is-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #ff9aa8;
+  border-color: rgba(212, 20, 55, 0.45);
+  background: rgba(212, 20, 55, 0.12);
+}
+
+.final-label.is-live::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff2d55;
+  box-shadow: 0 0 8px rgba(255, 45, 85, 0.9);
+  animation: livePulse 1.35s ease-in-out infinite;
+}
+
+.goal-alert {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 95;
+  width: min(370px, calc(100vw - 24px));
+  padding: 12px 14px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(212, 20, 55, 0.55);
+  background: linear-gradient(180deg, #171310, #080706);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.03);
+  transform: translateY(14px);
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.goal-alert[hidden] {
+  display: none;
+}
+
+.goal-alert.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.goal-alert-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.goal-alert-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ff9aa8;
+}
+
+#goalAlertCount {
+  color: #d9c9b8;
+  letter-spacing: 0.04em;
+}
+
+.goal-alert-close {
+  border: 0;
+  background: transparent;
+  color: #a49b8e;
+  font: inherit;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 3px;
+  border-radius: 5px;
+}
+
+.goal-alert-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.goal-alert-body {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 10px;
+}
+
+.goal-alert-team {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  flex: none;
+}
+
+.goal-alert-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.goal-alert-copy strong {
+  font-size: 0.98rem;
+  line-height: 1.15;
+}
+
+.goal-alert-copy span {
+  font-size: 0.72rem;
+  color: #b2a797;
+}
+
+.goal-alert-view {
+  width: 100%;
+  border: 1px solid rgba(212, 20, 55, 0.4);
+  background: rgba(212, 20, 55, 0.12);
+  color: #ffdbe0;
+  font: inherit;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.goal-alert-view:hover {
+  background: rgba(212, 20, 55, 0.22);
+}
+
+.score-num,
+.stat strong,
+.log-num,
+.bar-count,
+.count-badge {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .goal-alert {
+    right: 12px;
+    bottom: 12px;
+    width: calc(100vw - 24px);
+  }
+
+  .game-bar-badges {
+    justify-content: flex-start;
+  }
+
+  .team-name {
+    font-size: 0.76rem;
+    letter-spacing: 0.01em;
+  }
+}
+
+.game-select-wrap option,
+.filters option {
+  background: #0a0908;
+  color: var(--text);
+}
+
+.foot {
+  color: #786f63;
+}
+
+.score-date,
+.game-bar-count,
+.team-tag,
+.insight-note,
+.stat span,
+.log-coords {
+  color: var(--muted-soft);
+}
+
+.log-note,
+.dlg-note {
+  color: #d9cdbc;
+  border-left-color: rgba(212, 20, 55, 0.5);
+}
+
+.dlg-assists {
+  color: #cfc3b2;
+}
+
+.dlg-source a {
+  color: #f0b7a3;
+}
+
+.log-title .num {
+  color: var(--muted);
 }

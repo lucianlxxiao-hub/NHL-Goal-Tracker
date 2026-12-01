@@ -1,0 +1,41 @@
+name: Update live NHL goal feed
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch today's and yesterday's NHL games
+        run: python scripts/fetch-games.py --live
+
+      - name: Commit the feed if it changed
+        run: |
+          if git diff --quiet -- live.json; then
+            echo "No new goals — feed unchanged."
+            exit 0
+          fi
+          git config user.name "nhl-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.json
+          git commit -m "Update live NHL goal feed"
+          git pull --rebase origin main
+          git push
