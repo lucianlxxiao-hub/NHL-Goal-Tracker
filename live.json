@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-04T09:38:51+00:00",
+  "generated": "2026-12-04T18:20:12+00:00",
   "games": 12,
   "goals": 74,
   "live": 0
@@ -182,7 +182,7 @@
    "away": {
     "abbr": "NJD",
     "score": 5,
-    "sog": 21
+    "sog": 22
    },
    "home": {
     "abbr": "OTT",
@@ -485,7 +485,7 @@
    "home": {
     "abbr": "DET",
     "score": 0,
-    "sog": 31
+    "sog": 32
    },
    "finalPeriod": "REG",
    "goals": [
@@ -701,12 +701,12 @@
    "away": {
     "abbr": "SJS",
     "score": 3,
-    "sog": 24
+    "sog": 25
    },
    "home": {
     "abbr": "NYR",
     "score": 10,
-    "sog": 28
+    "sog": 30
    },
    "finalPeriod": "REG",
    "goals": [
@@ -1648,7 +1648,7 @@
    "away": {
     "abbr": "NYI",
     "score": 3,
-    "sog": 21
+    "sog": 22
    },
    "home": {
     "abbr": "PHI",
