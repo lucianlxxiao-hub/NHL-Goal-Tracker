@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-04T18:20:12+00:00",
-  "games": 12,
-  "goals": 74,
-  "live": 0
+  "generated": "2026-12-05T01:04:16+00:00",
+  "games": 13,
+  "goals": 75,
+  "live": 1
  },
  "games": [
   {
@@ -3124,7 +3124,7 @@
    "home": {
     "abbr": "VGK",
     "score": 6,
-    "sog": 34
+    "sog": 33
    },
    "finalPeriod": "REG",
    "goals": [
@@ -3468,7 +3468,7 @@
    "away": {
     "abbr": "MIN",
     "score": 5,
-    "sog": 30
+    "sog": 29
    },
    "home": {
     "abbr": "LAK",
@@ -3863,6 +3863,78 @@
      },
      "highlight": "https://nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
      "highlightId": 6409253792112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020460,
+   "date": "2026-12-04",
+   "venue": "UBS Arena",
+   "startTimeUTC": "2026-12-05T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "SJS",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "NYI",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020460-162",
+     "side": "home",
+     "period": "1",
+     "clock": "08:22",
+     "timeRemaining": "11:38",
+     "x": 72,
+     "y": 19,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Emil",
+      "last": "Heineman",
+      "name": "E. Heineman",
+      "number": 51,
+      "position": "L",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Logan",
+       "last": "Stanley",
+       "name": "L. Stanley",
+       "number": 8,
+       "position": "D"
+      },
+      {
+       "first": "Mathew",
+       "last": "Barzal",
+       "name": "M. Barzal",
+       "number": 13,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Yaroslav",
+      "last": "Askarov",
+      "name": "Y. Askarov",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/emil-heineman-with-a-goal-vs-san-jose-sharks-6409293798112",
+     "highlightId": 6409293798112,
      "goalInGame": null
     }
    ]
