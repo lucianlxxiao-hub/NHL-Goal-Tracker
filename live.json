@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-05T08:56:28+00:00",
+  "generated": "2026-12-05T17:37:17+00:00",
   "games": 4,
   "goals": 29,
   "live": 0
@@ -462,7 +462,7 @@
    "home": {
     "abbr": "VAN",
     "score": 4,
-    "sog": 25
+    "sog": 26
    },
    "finalPeriod": "REG",
    "goals": [
