@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-06T13:16:46+00:00",
-  "games": 12,
-  "goals": 80,
-  "live": 0
+  "generated": "2026-12-06T21:19:20+00:00",
+  "games": 13,
+  "goals": 82,
+  "live": 1
  },
  "games": [
   {
@@ -4183,6 +4183,130 @@
      },
      "highlight": "https://nhl.com/video/dal-van-lekkerimaki-scores-ppg-against-jake-oettinger-6409339246112",
      "highlightId": 6409339246112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020476,
+   "date": "2026-12-06",
+   "venue": "PPG Paints Arena",
+   "startTimeUTC": "2026-12-06T20:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "SJS",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020476-274",
+     "side": "home",
+     "period": "1",
+     "clock": "11:59",
+     "timeRemaining": "08:01",
+     "x": 86,
+     "y": 1,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Rutger",
+      "last": "McGroarty",
+      "name": "R. McGroarty",
+      "number": 2,
+      "position": "R",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Ben",
+       "last": "Kindel",
+       "name": "B. Kindel",
+       "number": 81,
+       "position": "C"
+      },
+      {
+       "first": "Evgeni",
+       "last": "Malkin",
+       "name": "E. Malkin",
+       "number": 71,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Yaroslav",
+      "last": "Askarov",
+      "name": "Y. Askarov",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/sjs-pit-mcgroarty-scores-goal-against-yaroslav-askarov-6409356612112",
+     "highlightId": 6409356612112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020476-419",
+     "side": "away",
+     "period": "1",
+     "clock": "19:07",
+     "timeRemaining": "00:53",
+     "x": -79,
+     "y": -1,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Will",
+      "last": "Smith",
+      "name": "W. Smith",
+      "number": 2,
+      "position": "C",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Macklin",
+       "last": "Celebrini",
+       "name": "M. Celebrini",
+       "number": 71,
+       "position": "C"
+      },
+      {
+       "first": "Dmitry",
+       "last": "Orlov",
+       "name": "D. Orlov",
+       "number": 9,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Sergei",
+      "last": "Murashov",
+      "name": "S. Murashov",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/sjs-pit-smith-scores-goal-against-sergey-murashov-6409356034112",
+     "highlightId": 6409356034112,
      "goalInGame": null
     }
    ]
