@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-05T23:26:52+00:00",
-  "games": 7,
-  "goals": 47,
-  "live": 0
+  "generated": "2026-12-06T04:07:42+00:00",
+  "games": 16,
+  "goals": 103,
+  "live": 2
  },
  "games": [
   {
@@ -2469,6 +2469,2928 @@
      "highlight": "https://nhl.com/video/cbj-nsh-nichushkin-scores-goal-against-juuse-saros-6409326411112",
      "highlightId": 6409326411112,
      "goalInGame": 2
+    }
+   ]
+  },
+  {
+   "id": 2026020467,
+   "date": "2026-12-05",
+   "venue": "PPG Paints Arena",
+   "startTimeUTC": "2026-12-05T20:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "NJD",
+    "score": 7,
+    "sog": 35
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 4,
+    "sog": 32
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020467-96",
+     "side": "away",
+     "period": "1",
+     "clock": "03:01",
+     "timeRemaining": "16:59",
+     "x": -48,
+     "y": 1,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jack",
+      "last": "Hughes",
+      "name": "J. Hughes",
+      "number": 86,
+      "position": "C",
+      "seasonGoals": 14
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/njd-pit-hughes-scores-goal-against-arturs-silovs-6409323215112",
+     "highlightId": 6409323215112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-297",
+     "side": "away",
+     "period": "1",
+     "clock": "13:10",
+     "timeRemaining": "06:50",
+     "x": -83,
+     "y": -5,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Arseny",
+      "last": "Gritsyuk",
+      "name": "A. Gritsyuk",
+      "number": 81,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Nico",
+       "last": "Hischier",
+       "name": "N. Hischier",
+       "number": 13,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/njd-pit-gritsyuk-scores-goal-against-arturs-silovs-6409323243112",
+     "highlightId": 6409323243112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-353",
+     "side": "away",
+     "period": "1",
+     "clock": "13:44",
+     "timeRemaining": "06:16",
+     "x": -79,
+     "y": -5,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Luke",
+      "last": "Evangelista",
+      "name": "L. Evangelista",
+      "number": 77,
+      "position": "R",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/njd-pit-evangelista-scores-goal-against-arturs-silovs-6409325384112",
+     "highlightId": 6409325384112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-602",
+     "side": "home",
+     "period": "2",
+     "clock": "09:25",
+     "timeRemaining": "10:35",
+     "x": -67,
+     "y": -10,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Rickard",
+      "last": "Rakell",
+      "name": "R. Rakell",
+      "number": 67,
+      "position": "R",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Connor",
+       "last": "Dewar",
+       "name": "C. Dewar",
+       "number": 19,
+       "position": "C"
+      },
+      {
+       "first": "Trevor",
+       "last": "van Riemsdyk",
+       "name": "T. van Riemsdyk",
+       "number": 57,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/njd-pit-rakell-scores-goal-against-jake-allen-6409325945112",
+     "highlightId": 6409325945112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-609",
+     "side": "home",
+     "period": "2",
+     "clock": "09:59",
+     "timeRemaining": "10:01",
+     "x": -82,
+     "y": -1,
+     "net": "L",
+     "shotType": "Deflection",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Sidney",
+      "last": "Crosby",
+      "name": "S. Crosby",
+      "number": 87,
+      "position": "C",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Kris",
+       "last": "Letang",
+       "name": "K. Letang",
+       "number": 58,
+       "position": "D"
+      },
+      {
+       "first": "Evgeni",
+       "last": "Malkin",
+       "name": "E. Malkin",
+       "number": 71,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/njd-pit-crosby-scores-goal-against-jake-allen-6409326247112",
+     "highlightId": 6409326247112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-307",
+     "side": "away",
+     "period": "3",
+     "clock": "04:15",
+     "timeRemaining": "15:45",
+     "x": -86,
+     "y": -5,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Connor",
+      "last": "Brown",
+      "name": "C. Brown",
+      "number": 16,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Timo",
+       "last": "Meier",
+       "name": "T. Meier",
+       "number": 28,
+       "position": "R"
+      },
+      {
+       "first": "Jack",
+       "last": "Hughes",
+       "name": "J. Hughes",
+       "number": 86,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/njd-pit-brown-scores-goal-against-arturs-silovs-6409328614112",
+     "highlightId": 6409328614112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-873",
+     "side": "home",
+     "period": "3",
+     "clock": "05:52",
+     "timeRemaining": "14:08",
+     "x": 89,
+     "y": -21,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Rutger",
+      "last": "McGroarty",
+      "name": "R. McGroarty",
+      "number": 2,
+      "position": "R",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Erik",
+       "last": "Karlsson",
+       "name": "E. Karlsson",
+       "number": 65,
+       "position": "D"
+      },
+      {
+       "first": "Ville",
+       "last": "Koivunen",
+       "name": "V. Koivunen",
+       "number": 41,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/njd-pit-mcgroarty-scores-goal-against-jake-allen-6409328234112",
+     "highlightId": 6409328234112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-886",
+     "side": "home",
+     "period": "3",
+     "clock": "06:31",
+     "timeRemaining": "13:29",
+     "x": 69,
+     "y": 14,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tommy",
+      "last": "Novak",
+      "name": "T. Novak",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Kaedan",
+       "last": "Korczak",
+       "name": "K. Korczak",
+       "number": 6,
+       "position": "D"
+      },
+      {
+       "first": "Ben",
+       "last": "Kindel",
+       "name": "B. Kindel",
+       "number": 81,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/njd-pit-novak-scores-goal-against-jake-allen-6409328033112",
+     "highlightId": 6409328033112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020467-308",
+     "side": "away",
+     "period": "3",
+     "clock": "09:02",
+     "timeRemaining": "10:58",
+     "x": -84,
+     "y": -10,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Jack",
+      "last": "Hughes",
+      "name": "J. Hughes",
+      "number": 86,
+      "position": "C",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Nico",
+       "last": "Hischier",
+       "name": "N. Hischier",
+       "number": 13,
+       "position": "C"
+      },
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 5,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/njd-pit-hughes-scores-ppg-against-arturs-silovs-6409327655112",
+     "highlightId": 6409327655112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020467-1079",
+     "side": "away",
+     "period": "3",
+     "clock": "17:55",
+     "timeRemaining": "02:05",
+     "x": -27,
+     "y": 18,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Connor",
+      "last": "Brown",
+      "name": "C. Brown",
+      "number": 16,
+      "position": "R",
+      "seasonGoals": 12
+     },
+     "assists": [
+      {
+       "first": "Jack",
+       "last": "Hughes",
+       "name": "J. Hughes",
+       "number": 86,
+       "position": "C"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 6,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/njd-pit-brown-scores-empty-net-goal-6409329728112",
+     "highlightId": 6409329728112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020467-1085",
+     "side": "away",
+     "period": "3",
+     "clock": "18:11",
+     "timeRemaining": "01:49",
+     "x": 92,
+     "y": -25,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Luke",
+      "last": "Evangelista",
+      "name": "L. Evangelista",
+      "number": 77,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Cody",
+       "last": "Glass",
+       "name": "C. Glass",
+       "number": 12,
+       "position": "C"
+      },
+      {
+       "first": "Dougie",
+       "last": "Hamilton",
+       "name": "D. Hamilton",
+       "number": 7,
+       "position": "D"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 7,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/njd-pit-evangelista-scores-empty-net-goal-6409328555112",
+     "highlightId": 6409328555112,
+     "goalInGame": 2
+    }
+   ]
+  },
+  {
+   "id": 2026020468,
+   "date": "2026-12-05",
+   "venue": "Scotiabank Saddledome",
+   "startTimeUTC": "2026-12-05T20:30:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "WSH",
+    "score": 10,
+    "sog": 28
+   },
+   "home": {
+    "abbr": "CGY",
+    "score": 3,
+    "sog": 25
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020468-64",
+     "side": "away",
+     "period": "1",
+     "clock": "00:43",
+     "timeRemaining": "19:17",
+     "x": 75,
+     "y": 12,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Pierre-Luc",
+      "last": "Dubois",
+      "name": "P. Dubois",
+      "number": 80,
+      "position": "C",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Aliaksei",
+       "last": "Protas",
+       "name": "A. Protas",
+       "number": 21,
+       "position": "L"
+      },
+      {
+       "first": "Vincent",
+       "last": "Desharnais",
+       "name": "V. Desharnais",
+       "number": 73,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-dubois-scores-goal-against-devin-cooley-6409325400112",
+     "highlightId": 6409325400112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-203",
+     "side": "away",
+     "period": "1",
+     "clock": "06:47",
+     "timeRemaining": "13:13",
+     "x": 86,
+     "y": -7,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Ryan",
+      "last": "Leonard",
+      "name": "R. Leonard",
+      "number": 9,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Cole",
+       "last": "Hutson",
+       "name": "C. Hutson",
+       "number": 44,
+       "position": "D"
+      },
+      {
+       "first": "Ilya",
+       "last": "Protas",
+       "name": "I. Protas",
+       "number": 62,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-leonard-scores-ppg-against-devin-cooley-6409325497112",
+     "highlightId": 6409325497112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-244",
+     "side": "away",
+     "period": "1",
+     "clock": "09:32",
+     "timeRemaining": "10:28",
+     "x": 81,
+     "y": 0,
+     "net": "R",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Ilya",
+      "last": "Protas",
+      "name": "I. Protas",
+      "number": 62,
+      "position": "L",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Tom",
+       "last": "Wilson",
+       "name": "T. Wilson",
+       "number": 43,
+       "position": "R"
+      },
+      {
+       "first": "Ryan",
+       "last": "Leonard",
+       "name": "R. Leonard",
+       "number": 9,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-protas-scores-goal-against-devin-cooley-6409325812112",
+     "highlightId": 6409325812112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-361",
+     "side": "away",
+     "period": "1",
+     "clock": "13:52",
+     "timeRemaining": "06:08",
+     "x": 77,
+     "y": 25,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Dylan",
+      "last": "Strome",
+      "name": "D. Strome",
+      "number": 17,
+      "position": "C",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Cole",
+       "last": "Hutson",
+       "name": "C. Hutson",
+       "number": 44,
+       "position": "D"
+      },
+      {
+       "first": "Alex",
+       "last": "Ovechkin",
+       "name": "A. Ovechkin",
+       "number": 8,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-strome-scores-goal-against-devin-cooley-6409326592112",
+     "highlightId": 6409326592112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-375",
+     "side": "home",
+     "period": "1",
+     "clock": "15:00",
+     "timeRemaining": "05:00",
+     "x": -58,
+     "y": -13,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Martin",
+      "last": "Pospisil",
+      "name": "M. Pospisil",
+      "number": 76,
+      "position": "C",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Simon",
+       "last": "Nemec",
+       "name": "S. Nemec",
+       "number": 71,
+       "position": "D"
+      },
+      {
+       "first": "Matvei",
+       "last": "Gridin",
+       "name": "M. Gridin",
+       "number": 92,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Logan",
+      "last": "Thompson",
+      "name": "L. Thompson",
+      "number": 48,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-pospisil-scores-goal-against-logan-thompson-6409326496112",
+     "highlightId": 6409326496112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-391",
+     "side": "home",
+     "period": "1",
+     "clock": "16:14",
+     "timeRemaining": "03:46",
+     "x": -76,
+     "y": -4,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Maxim",
+      "last": "Tsyplakov",
+      "name": "M. Tsyplakov",
+      "number": 72,
+      "position": "R",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Jonathan",
+       "last": "Castagna",
+       "name": "J. Castagna",
+       "number": 38,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Logan",
+      "last": "Thompson",
+      "name": "L. Thompson",
+      "number": 48,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-tsyplakov-scores-goal-against-logan-thompson-6409324659112",
+     "highlightId": 6409324659112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-429",
+     "side": "away",
+     "period": "1",
+     "clock": "18:19",
+     "timeRemaining": "01:41",
+     "x": 86,
+     "y": 8,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Boone",
+      "last": "Jenner",
+      "name": "B. Jenner",
+      "number": 22,
+      "position": "C",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Justin",
+       "last": "Sourdif",
+       "name": "J. Sourdif",
+       "number": 34,
+       "position": "C"
+      },
+      {
+       "first": "Matt",
+       "last": "Roy",
+       "name": "M. Roy",
+       "number": 3,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 5,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-jenner-scores-goal-against-dustin-wolf-6409327088112",
+     "highlightId": 6409327088112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-539",
+     "side": "away",
+     "period": "2",
+     "clock": "05:31",
+     "timeRemaining": "14:29",
+     "x": -72,
+     "y": 12,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "SH",
+     "situation": "1451",
+     "scorer": {
+      "first": "Tom",
+      "last": "Wilson",
+      "name": "T. Wilson",
+      "number": 43,
+      "position": "R",
+      "seasonGoals": 4
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 6,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-wilson-scores-shg-against-dustin-wolf-6409326436112",
+     "highlightId": 6409326436112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-152",
+     "side": "away",
+     "period": "2",
+     "clock": "06:19",
+     "timeRemaining": "13:41",
+     "x": -82,
+     "y": 2,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Boone",
+      "last": "Jenner",
+      "name": "B. Jenner",
+      "number": 22,
+      "position": "C",
+      "seasonGoals": 12
+     },
+     "assists": [
+      {
+       "first": "Alex",
+       "last": "Tuch",
+       "name": "A. Tuch",
+       "number": 89,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 7,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-jenner-scores-goal-against-dustin-wolf-6409327997112",
+     "highlightId": 6409327997112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020468-686",
+     "side": "away",
+     "period": "2",
+     "clock": "13:03",
+     "timeRemaining": "06:57",
+     "x": -72,
+     "y": -19,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Dylan",
+      "last": "Strome",
+      "name": "D. Strome",
+      "number": 17,
+      "position": "C",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Jack",
+       "last": "St. Ivany",
+       "name": "J. St. Ivany",
+       "number": 29,
+       "position": "D"
+      },
+      {
+       "first": "Cole",
+       "last": "Hutson",
+       "name": "C. Hutson",
+       "number": 44,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 8,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-strome-scores-goal-against-dustin-wolf-6409327252112",
+     "highlightId": 6409327252112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020468-770",
+     "side": "away",
+     "period": "2",
+     "clock": "19:13",
+     "timeRemaining": "00:47",
+     "x": -74,
+     "y": 23,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Alex",
+      "last": "Ovechkin",
+      "name": "A. Ovechkin",
+      "number": 8,
+      "position": "L",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Cole",
+       "last": "Hutson",
+       "name": "C. Hutson",
+       "number": 44,
+       "position": "D"
+      },
+      {
+       "first": "Dylan",
+       "last": "Strome",
+       "name": "D. Strome",
+       "number": 17,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 9,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-ovechkin-scores-goal-against-dustin-wolf-6409327638112",
+     "highlightId": 6409327638112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-888",
+     "side": "away",
+     "period": "3",
+     "clock": "07:40",
+     "timeRemaining": "12:20",
+     "x": 60,
+     "y": -14,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "SH",
+     "situation": "1451",
+     "scorer": {
+      "first": "Ethen",
+      "last": "Frank",
+      "name": "E. Frank",
+      "number": 53,
+      "position": "R",
+      "seasonGoals": 1
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 10,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-frank-scores-shg-against-dustin-wolf-6409327964112",
+     "highlightId": 6409327964112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020468-934",
+     "side": "home",
+     "period": "3",
+     "clock": "10:48",
+     "timeRemaining": "09:12",
+     "x": -39,
+     "y": -20,
+     "net": "L",
+     "shotType": "Slap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jake",
+      "last": "Middleton",
+      "name": "J. Middleton",
+      "number": 55,
+      "position": "D",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Joel",
+       "last": "Farabee",
+       "name": "J. Farabee",
+       "number": 86,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Logan",
+      "last": "Thompson",
+      "name": "L. Thompson",
+      "number": 48,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 10,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/wsh-cgy-middleton-scores-goal-against-logan-thompson-6409328060112",
+     "highlightId": 6409328060112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020469,
+   "date": "2026-12-05",
+   "venue": "Canadian Tire Centre",
+   "startTimeUTC": "2026-12-06T00:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "TBL",
+    "score": 0,
+    "sog": 27
+   },
+   "home": {
+    "abbr": "OTT",
+    "score": 4,
+    "sog": 17
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020469-408",
+     "side": "home",
+     "period": "1",
+     "clock": "17:28",
+     "timeRemaining": "02:32",
+     "x": 47,
+     "y": -20,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tyler",
+      "last": "Kleven",
+      "name": "T. Kleven",
+      "number": 43,
+      "position": "D",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Tim",
+       "last": "Stützle",
+       "name": "T. Stützle",
+       "number": 18,
+       "position": "C"
+      },
+      {
+       "first": "Dylan",
+       "last": "Cozens",
+       "name": "D. Cozens",
+       "number": 24,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "A. Vasilevskiy",
+      "number": 88,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/tbl-ott-kleven-scores-goal-against-andrei-vasilevskiy-6409330611112",
+     "highlightId": 6409330611112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020469-467",
+     "side": "home",
+     "period": "2",
+     "clock": "01:33",
+     "timeRemaining": "18:27",
+     "x": -53,
+     "y": -5,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Dylan",
+      "last": "Cozens",
+      "name": "D. Cozens",
+      "number": 24,
+      "position": "C",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Tim",
+       "last": "Stützle",
+       "name": "T. Stützle",
+       "number": 18,
+       "position": "C"
+      },
+      {
+       "first": "Thomas",
+       "last": "Chabot",
+       "name": "T. Chabot",
+       "number": 72,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "A. Vasilevskiy",
+      "number": 88,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/tbl-ott-cozens-scores-goal-against-andrei-vasilevskiy-6409331614112",
+     "highlightId": 6409331614112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020469-517",
+     "side": "home",
+     "period": "2",
+     "clock": "05:25",
+     "timeRemaining": "14:35",
+     "x": -72,
+     "y": 11,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jake",
+      "last": "Sanderson",
+      "name": "J. Sanderson",
+      "number": 85,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "A. Vasilevskiy",
+      "number": 88,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/tbl-ott-sanderson-scores-goal-against-andrei-vasilevskiy-6409333858112",
+     "highlightId": 6409333858112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020469-1002",
+     "side": "home",
+     "period": "3",
+     "clock": "12:03",
+     "timeRemaining": "07:57",
+     "x": -43,
+     "y": -33,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "0651",
+     "scorer": {
+      "first": "Nick",
+      "last": "Cousins",
+      "name": "N. Cousins",
+      "number": 21,
+      "position": "C",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Hayden",
+       "last": "Hodgson",
+       "name": "H. Hodgson",
+       "number": 42,
+       "position": "R"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 0,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/tbl-ott-cousins-scores-empty-net-goal-6409335477112",
+     "highlightId": 6409335477112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020470,
+   "date": "2026-12-05",
+   "venue": "Madison Square Garden",
+   "startTimeUTC": "2026-12-06T00:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "COL",
+    "score": 4,
+    "sog": 39
+   },
+   "home": {
+    "abbr": "NYR",
+    "score": 3,
+    "sog": 18
+   },
+   "finalPeriod": "OT",
+   "goals": [
+    {
+     "id": "2026020470-340",
+     "side": "away",
+     "period": "1",
+     "clock": "16:08",
+     "timeRemaining": "03:52",
+     "x": 82,
+     "y": 10,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Brent",
+      "last": "Burns",
+      "name": "B. Burns",
+      "number": 84,
+      "position": "D",
+      "seasonGoals": 1
+     },
+     "assists": [
+      {
+       "first": "Gabriel",
+       "last": "Landeskog",
+       "name": "G. Landeskog",
+       "number": 92,
+       "position": "L"
+      },
+      {
+       "first": "Martin",
+       "last": "Necas",
+       "name": "M. Necas",
+       "number": 88,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/col-nyr-burns-scores-goal-against-joonas-korpisalo-6409330790112",
+     "highlightId": 6409330790112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020470-711",
+     "side": "home",
+     "period": "2",
+     "clock": "09:31",
+     "timeRemaining": "10:29",
+     "x": 79,
+     "y": -7,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Will",
+      "last": "Cuylle",
+      "name": "W. Cuylle",
+      "number": 50,
+      "position": "L",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Jaroslav",
+       "last": "Chmelar",
+       "name": "J. Chmelar",
+       "number": 49,
+       "position": "R"
+      },
+      {
+       "first": "Noah",
+       "last": "Laba",
+       "name": "N. Laba",
+       "number": 42,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Scott",
+      "last": "Wedgewood",
+      "name": "S. Wedgewood",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/col-nyr-cuylle-scores-goal-against-scott-wedgewood-6409333272112",
+     "highlightId": 6409333272112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020470-732",
+     "side": "home",
+     "period": "2",
+     "clock": "10:58",
+     "timeRemaining": "09:02",
+     "x": 73,
+     "y": 1,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "J.T.",
+      "last": "Miller",
+      "name": "J. Miller",
+      "number": 10,
+      "position": "C",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Sean",
+       "last": "Durzi",
+       "name": "S. Durzi",
+       "number": 5,
+       "position": "D"
+      },
+      {
+       "first": "Vladislav",
+       "last": "Gavrikov",
+       "name": "V. Gavrikov",
+       "number": 44,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Scott",
+      "last": "Wedgewood",
+      "name": "S. Wedgewood",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/col-nyr-miller-scores-goal-against-scott-wedgewood-6409333859112",
+     "highlightId": 6409333859112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020470-794",
+     "side": "away",
+     "period": "2",
+     "clock": "15:49",
+     "timeRemaining": "04:11",
+     "x": -67,
+     "y": 5,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Artturi",
+      "last": "Lehkonen",
+      "name": "A. Lehkonen",
+      "number": 62,
+      "position": "L",
+      "seasonGoals": 20
+     },
+     "assists": [
+      {
+       "first": "T.J.",
+       "last": "Hughes",
+       "name": "T. Hughes",
+       "number": 13,
+       "position": "R"
+      },
+      {
+       "first": "Brock",
+       "last": "Nelson",
+       "name": "B. Nelson",
+       "number": 11,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/col-nyr-lehkonen-scores-ppg-against-joonas-korpisalo-6409333874112",
+     "highlightId": 6409333874112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020470-808",
+     "side": "home",
+     "period": "2",
+     "clock": "16:25",
+     "timeRemaining": "03:35",
+     "x": 85,
+     "y": 2,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Will",
+      "last": "Cuylle",
+      "name": "W. Cuylle",
+      "number": 50,
+      "position": "L",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Mika",
+       "last": "Zibanejad",
+       "name": "M. Zibanejad",
+       "number": 93,
+       "position": "C"
+      },
+      {
+       "first": "Scott",
+       "last": "Morrow",
+       "name": "S. Morrow",
+       "number": 60,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Scott",
+      "last": "Wedgewood",
+      "name": "S. Wedgewood",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/col-nyr-cuylle-scores-ppg-against-scott-wedgewood-6409334073112",
+     "highlightId": 6409334073112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020470-1117",
+     "side": "away",
+     "period": "3",
+     "clock": "17:13",
+     "timeRemaining": "02:47",
+     "x": 91,
+     "y": -7,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "T.J.",
+      "last": "Hughes",
+      "name": "T. Hughes",
+      "number": 13,
+      "position": "R",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Brent",
+       "last": "Burns",
+       "name": "B. Burns",
+       "number": 84,
+       "position": "D"
+      },
+      {
+       "first": "Artturi",
+       "last": "Lehkonen",
+       "name": "A. Lehkonen",
+       "number": 62,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/col-nyr-hughes-scores-goal-against-joonas-korpisalo-6409334221112",
+     "highlightId": 6409334221112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020470-1243",
+     "side": "away",
+     "period": "OT",
+     "clock": "03:43",
+     "timeRemaining": "01:17",
+     "x": -71,
+     "y": -14,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "3v3",
+     "situation": "1331",
+     "scorer": {
+      "first": "Nazem",
+      "last": "Kadri",
+      "name": "N. Kadri",
+      "number": 91,
+      "position": "C",
+      "seasonGoals": 8
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/col-nyr-kadri-scores-goal-against-joonas-korpisalo-6409335885112",
+     "highlightId": 6409335885112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020471,
+   "date": "2026-12-05",
+   "venue": "Lenovo Center",
+   "startTimeUTC": "2026-12-06T00:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "TOR",
+    "score": 3,
+    "sog": 25
+   },
+   "home": {
+    "abbr": "CAR",
+    "score": 4,
+    "sog": 39
+   },
+   "finalPeriod": "OT",
+   "goals": [
+    {
+     "id": "2026020471-163",
+     "side": "away",
+     "period": "1",
+     "clock": "08:37",
+     "timeRemaining": "11:23",
+     "x": 56,
+     "y": -19,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Nick",
+      "last": "Paul",
+      "name": "N. Paul",
+      "number": 20,
+      "position": "L",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Oliver",
+       "last": "Ekman-Larsson",
+       "name": "O. Ekman-Larsson",
+       "number": 95,
+       "position": "D"
+      },
+      {
+       "first": "Anthony",
+       "last": "Stolarz",
+       "name": "A. Stolarz",
+       "number": 41,
+       "position": "G"
+      }
+     ],
+     "goalie": {
+      "first": "Brandon",
+      "last": "Bussi",
+      "name": "B. Bussi",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/tor-car-paul-scores-ppg-against-brandon-bussi-6409331571112",
+     "highlightId": 6409331571112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-195",
+     "side": "home",
+     "period": "1",
+     "clock": "10:18",
+     "timeRemaining": "09:42",
+     "x": -64,
+     "y": -23,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Taylor",
+      "last": "Hall",
+      "name": "T. Hall",
+      "number": 71,
+      "position": "L",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Sebastian",
+       "last": "Aho",
+       "name": "S. Aho",
+       "number": 20,
+       "position": "C"
+      },
+      {
+       "first": "Shayne",
+       "last": "Gostisbehere",
+       "name": "S. Gostisbehere",
+       "number": 4,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Anthony",
+      "last": "Stolarz",
+      "name": "A. Stolarz",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/tor-car-hall-scores-ppg-against-anthony-stolarz-6409330300112",
+     "highlightId": 6409330300112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-698",
+     "side": "home",
+     "period": "2",
+     "clock": "14:31",
+     "timeRemaining": "05:29",
+     "x": 57,
+     "y": -1,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jackson",
+      "last": "Blake",
+      "name": "J. Blake",
+      "number": 53,
+      "position": "R",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "K'Andre",
+       "last": "Miller",
+       "name": "K. Miller",
+       "number": 19,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Anthony",
+      "last": "Stolarz",
+      "name": "A. Stolarz",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/tor-car-blake-scores-goal-against-anthony-stolarz-6409334370112",
+     "highlightId": 6409334370112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-731",
+     "side": "away",
+     "period": "2",
+     "clock": "17:08",
+     "timeRemaining": "02:52",
+     "x": -68,
+     "y": 0,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Colton",
+      "last": "Sissons",
+      "name": "C. Sissons",
+      "number": 15,
+      "position": "C",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Easton",
+       "last": "Cowan",
+       "name": "E. Cowan",
+       "number": 53,
+       "position": "R"
+      },
+      {
+       "first": "Oliver",
+       "last": "Ekman-Larsson",
+       "name": "O. Ekman-Larsson",
+       "number": 95,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Brandon",
+      "last": "Bussi",
+      "name": "B. Bussi",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/tor-car-sissons-scores-goal-against-brandon-bussi-6409333189112",
+     "highlightId": 6409333189112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-859",
+     "side": "away",
+     "period": "3",
+     "clock": "07:07",
+     "timeRemaining": "12:53",
+     "x": 81,
+     "y": -18,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Brandon",
+      "last": "Duhaime",
+      "name": "B. Duhaime",
+      "number": 24,
+      "position": "L",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Dakota",
+       "last": "Mermis",
+       "name": "D. Mermis",
+       "number": 36,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Brandon",
+      "last": "Bussi",
+      "name": "B. Bussi",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/tor-car-duhaime-scores-goal-against-brandon-bussi-6409334496112",
+     "highlightId": 6409334496112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-927",
+     "side": "home",
+     "period": "3",
+     "clock": "12:40",
+     "timeRemaining": "07:20",
+     "x": -82,
+     "y": 11,
+     "net": "L",
+     "shotType": "Deflection",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jordan",
+      "last": "Martinook",
+      "name": "J. Martinook",
+      "number": 48,
+      "position": "L",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Jaccob",
+       "last": "Slavin",
+       "name": "J. Slavin",
+       "number": 74,
+       "position": "D"
+      },
+      {
+       "first": "Jalen",
+       "last": "Chatfield",
+       "name": "J. Chatfield",
+       "number": 5,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Anthony",
+      "last": "Stolarz",
+      "name": "A. Stolarz",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/tor-car-martinook-scores-goal-against-anthony-stolarz-6409334802112",
+     "highlightId": 6409334802112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020471-1039",
+     "side": "home",
+     "period": "OT",
+     "clock": "01:49",
+     "timeRemaining": "03:11",
+     "x": 62,
+     "y": 18,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1341",
+     "scorer": {
+      "first": "Shayne",
+      "last": "Gostisbehere",
+      "name": "S. Gostisbehere",
+      "number": 4,
+      "position": "D",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Sebastian",
+       "last": "Aho",
+       "name": "S. Aho",
+       "number": 20,
+       "position": "C"
+      },
+      {
+       "first": "Jackson",
+       "last": "Blake",
+       "name": "J. Blake",
+       "number": 53,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Anthony",
+      "last": "Stolarz",
+      "name": "A. Stolarz",
+      "number": 41,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/tor-car-gostisbehere-scores-ppg-against-anthony-stolarz-6409335041112",
+     "highlightId": 6409335041112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020472,
+   "date": "2026-12-05",
+   "venue": "T-Mobile Arena",
+   "startTimeUTC": "2026-12-06T00:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "WPG",
+    "score": 2,
+    "sog": 21
+   },
+   "home": {
+    "abbr": "VGK",
+    "score": 3,
+    "sog": 33
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020472-543",
+     "side": "away",
+     "period": "2",
+     "clock": "04:03",
+     "timeRemaining": "15:57",
+     "x": -58,
+     "y": 13,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Mark",
+      "last": "Scheifele",
+      "name": "M. Scheifele",
+      "number": 55,
+      "position": "C",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Kyle",
+       "last": "Connor",
+       "name": "K. Connor",
+       "number": 81,
+       "position": "L"
+      },
+      {
+       "first": "Gabriel",
+       "last": "Vilardi",
+       "name": "G. Vilardi",
+       "number": 13,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wpg-vgk-scheifele-scores-goal-against-carter-hart-6409332968112",
+     "highlightId": 6409332968112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020472-621",
+     "side": "away",
+     "period": "2",
+     "clock": "06:19",
+     "timeRemaining": "13:41",
+     "x": -65,
+     "y": -14,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Cole",
+      "last": "Koepke",
+      "name": "C. Koepke",
+      "number": 45,
+      "position": "L",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Isak",
+       "last": "Rosen",
+       "name": "I. Rosen",
+       "number": 27,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/wpg-vgk-koepke-scores-goal-against-carter-hart-6409332625112",
+     "highlightId": 6409332625112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020472-738",
+     "side": "home",
+     "period": "2",
+     "clock": "14:40",
+     "timeRemaining": "05:20",
+     "x": 81,
+     "y": 1,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Raphael",
+      "last": "Lavoie",
+      "name": "R. Lavoie",
+      "number": 36,
+      "position": "C",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Marc",
+       "last": "Gatcomb",
+       "name": "M. Gatcomb",
+       "number": 17,
+       "position": "C"
+      },
+      {
+       "first": "Brett",
+       "last": "Howden",
+       "name": "B. Howden",
+       "number": 21,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Nico",
+      "last": "Daws",
+      "name": "N. Daws",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/wpg-vgk-lavoie-scores-goal-against-nicolas-daws-6409332893112",
+     "highlightId": 6409332893112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020472-869",
+     "side": "home",
+     "period": "3",
+     "clock": "04:20",
+     "timeRemaining": "15:40",
+     "x": -84,
+     "y": -5,
+     "net": "L",
+     "shotType": "Deflection",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Mitch",
+      "last": "Marner",
+      "name": "M. Marner",
+      "number": 93,
+      "position": "R",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Trevor",
+       "last": "Connelly",
+       "name": "T. Connelly",
+       "number": 24,
+       "position": "L"
+      },
+      {
+       "first": "Parker",
+       "last": "Wotherspoon",
+       "name": "P. Wotherspoon",
+       "number": 29,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Nico",
+      "last": "Daws",
+      "name": "N. Daws",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/wpg-vgk-marner-scores-goal-against-nicolas-daws-6409332729112",
+     "highlightId": 6409332729112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020472-161",
+     "side": "home",
+     "period": "3",
+     "clock": "15:31",
+     "timeRemaining": "04:29",
+     "x": -79,
+     "y": 0,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Tomas",
+      "last": "Hertl",
+      "name": "T. Hertl",
+      "number": 48,
+      "position": "C",
+      "seasonGoals": 12
+     },
+     "assists": [
+      {
+       "first": "Mitch",
+       "last": "Marner",
+       "name": "M. Marner",
+       "number": 93,
+       "position": "R"
+      },
+      {
+       "first": "Jack",
+       "last": "Eichel",
+       "name": "J. Eichel",
+       "number": 9,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Nico",
+      "last": "Daws",
+      "name": "N. Daws",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/wpg-vgk-hertl-scores-ppg-against-nicolas-daws-6409334420112",
+     "highlightId": 6409334420112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020473,
+   "date": "2026-12-05",
+   "venue": "Grand Casino Arena",
+   "startTimeUTC": "2026-12-06T01:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "PHI",
+    "score": 1,
+    "sog": 17
+   },
+   "home": {
+    "abbr": "MIN",
+    "score": 2,
+    "sog": 22
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020473-786",
+     "side": "home",
+     "period": "2",
+     "clock": "15:09",
+     "timeRemaining": "04:51",
+     "x": 76,
+     "y": 15,
+     "net": "R",
+     "shotType": "Slap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Maxim",
+      "last": "Shabanov",
+      "name": "M. Shabanov",
+      "number": 49,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Quinn",
+       "last": "Hughes",
+       "name": "Q. Hughes",
+       "number": 43,
+       "position": "D"
+      },
+      {
+       "first": "Matt",
+       "last": "Boldy",
+       "name": "M. Boldy",
+       "number": 12,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Joseph",
+      "last": "Woll",
+      "name": "J. Woll",
+      "number": 53,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/phi-min-shabanov-scores-goal-against-joseph-woll-6409333748112",
+     "highlightId": 6409333748112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020473-799",
+     "side": "away",
+     "period": "2",
+     "clock": "15:36",
+     "timeRemaining": "04:24",
+     "x": -64,
+     "y": 13,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Travis",
+      "last": "Konecny",
+      "name": "T. Konecny",
+      "number": 11,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Matvei",
+       "last": "Michkov",
+       "name": "M. Michkov",
+       "number": 39,
+       "position": "R"
+      },
+      {
+       "first": "Travis",
+       "last": "Sanheim",
+       "name": "T. Sanheim",
+       "number": 6,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Filip",
+      "last": "Gustavsson",
+      "name": "F. Gustavsson",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/phi-min-konecny-scores-goal-against-filip-gustavsson-6409334522112",
+     "highlightId": 6409334522112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020473-977",
+     "side": "home",
+     "period": "3",
+     "clock": "08:21",
+     "timeRemaining": "11:39",
+     "x": -74,
+     "y": 0,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Bobby",
+      "last": "Brink",
+      "name": "B. Brink",
+      "number": 10,
+      "position": "R",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Matt",
+       "last": "Kiersted",
+       "name": "M. Kiersted",
+       "number": 26,
+       "position": "D"
+      },
+      {
+       "first": "Zach",
+       "last": "Bogosian",
+       "name": "Z. Bogosian",
+       "number": 24,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Joseph",
+      "last": "Woll",
+      "name": "J. Woll",
+      "number": 53,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/phi-min-brink-scores-goal-against-joseph-woll-6409336018112",
+     "highlightId": 6409336018112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020474,
+   "date": "2026-12-05",
+   "venue": "Crypto.com Arena",
+   "startTimeUTC": "2026-12-06T03:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "UTA",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "LAK",
+    "score": 3,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020474-62",
+     "side": "home",
+     "period": "1",
+     "clock": "00:43",
+     "timeRemaining": "19:17",
+     "x": -75,
+     "y": -12,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Trevor",
+      "last": "Moore",
+      "name": "T. Moore",
+      "number": 12,
+      "position": "L",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Brandt",
+       "last": "Clarke",
+       "name": "B. Clarke",
+       "number": 92,
+       "position": "D"
+      },
+      {
+       "first": "Brian",
+       "last": "Dumoulin",
+       "name": "B. Dumoulin",
+       "number": 2,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Karel",
+      "last": "Vejmelka",
+      "name": "K. Vejmelka",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/uta-lak-moore-scores-goal-against-karel-vejmelka-6409336198112",
+     "highlightId": 6409336198112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020474-85",
+     "side": "home",
+     "period": "1",
+     "clock": "01:58",
+     "timeRemaining": "18:02",
+     "x": -80,
+     "y": -3,
+     "net": "L",
+     "shotType": "Deflection",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Alex",
+      "last": "Turcotte",
+      "name": "A. Turcotte",
+      "number": 15,
+      "position": "C",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Cody",
+       "last": "Ceci",
+       "name": "C. Ceci",
+       "number": 5,
+       "position": "D"
+      },
+      {
+       "first": "Andre",
+       "last": "Lee",
+       "name": "A. Lee",
+       "number": 47,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Karel",
+      "last": "Vejmelka",
+      "name": "K. Vejmelka",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/uta-lak-turcotte-scores-goal-against-karel-vejmelka-6409335915112",
+     "highlightId": 6409335915112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020474-470",
+     "side": "home",
+     "period": "1",
+     "clock": "18:52",
+     "timeRemaining": "01:08",
+     "x": -80,
+     "y": -1,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Andre",
+      "last": "Lee",
+      "name": "A. Lee",
+      "number": 47,
+      "position": "L",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Brian",
+       "last": "Dumoulin",
+       "name": "B. Dumoulin",
+       "number": 2,
+       "position": "D"
+      },
+      {
+       "first": "Alex",
+       "last": "Turcotte",
+       "name": "A. Turcotte",
+       "number": 15,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Karel",
+      "last": "Vejmelka",
+      "name": "K. Vejmelka",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/uta-lak-lee-scores-goal-against-karel-vejmelka-6409335850112",
+     "highlightId": 6409335850112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020475,
+   "date": "2026-12-05",
+   "venue": "Rogers Arena",
+   "startTimeUTC": "2026-12-06T03:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "DAL",
+    "score": 2,
+    "sog": null
+   },
+   "home": {
+    "abbr": "VAN",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020475-146",
+     "side": "away",
+     "period": "1",
+     "clock": "06:24",
+     "timeRemaining": "13:36",
+     "x": 87,
+     "y": 3,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Miro",
+      "last": "Heiskanen",
+      "name": "M. Heiskanen",
+      "number": 4,
+      "position": "D",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Wyatt",
+       "last": "Johnston",
+       "name": "W. Johnston",
+       "number": 53,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Kevin",
+      "last": "Lankinen",
+      "name": "K. Lankinen",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/dal-van-heiskanen-scores-goal-against-kevin-lankinen-6409334952112",
+     "highlightId": 6409334952112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020475-270",
+     "side": "away",
+     "period": "1",
+     "clock": "11:47",
+     "timeRemaining": "08:13",
+     "x": 67,
+     "y": 21,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Roope",
+      "last": "Hintz",
+      "name": "R. Hintz",
+      "number": 24,
+      "position": "C",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Jason",
+       "last": "Robertson",
+       "name": "J. Robertson",
+       "number": 21,
+       "position": "L"
+      },
+      {
+       "first": "Arttu",
+       "last": "Hyry",
+       "name": "A. Hyry",
+       "number": 25,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Kevin",
+      "last": "Lankinen",
+      "name": "K. Lankinen",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/dal-van-hintz-scores-goal-against-kevin-lankinen-6409336630112",
+     "highlightId": 6409336630112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020475-454",
+     "side": "home",
+     "period": "2",
+     "clock": "01:57",
+     "timeRemaining": "18:03",
+     "x": 60,
+     "y": -14,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Liam",
+      "last": "Ohgren",
+      "name": "L. Ohgren",
+      "number": 92,
+      "position": "L",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Marco",
+       "last": "Rossi",
+       "name": "M. Rossi",
+       "number": 23,
+       "position": "C"
+      },
+      {
+       "first": "Filip",
+       "last": "Hronek",
+       "name": "F. Hronek",
+       "number": 17,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Oettinger",
+      "name": "J. Oettinger",
+      "number": 29,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
     }
    ]
   }
