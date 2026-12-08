@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-07T12:04:03+00:00",
-  "games": 6,
-  "goals": 38,
-  "live": 0
+  "generated": "2026-12-08T01:48:06+00:00",
+  "games": 9,
+  "goals": 51,
+  "live": 2
  },
  "games": [
   {
@@ -768,7 +768,7 @@
    "away": {
     "abbr": "OTT",
     "score": 2,
-    "sog": 19
+    "sog": 18
    },
    "home": {
     "abbr": "MTL",
@@ -929,12 +929,12 @@
    "away": {
     "abbr": "EDM",
     "score": 4,
-    "sog": 34
+    "sog": 35
    },
    "home": {
     "abbr": "CHI",
     "score": 2,
-    "sog": 28
+    "sog": 27
    },
    "finalPeriod": "REG",
    "goals": [
@@ -1248,7 +1248,7 @@
    "away": {
     "abbr": "WPG",
     "score": 3,
-    "sog": 24
+    "sog": 25
    },
    "home": {
     "abbr": "ANA",
@@ -2021,6 +2021,705 @@
      },
      "highlight": "https://nhl.com/video/buf-sea-montour-scores-empty-net-goal-6409365867112",
      "highlightId": 6409365867112,
+     "goalInGame": 2
+    }
+   ]
+  },
+  {
+   "id": 2026020482,
+   "date": "2026-12-07",
+   "venue": "UBS Arena",
+   "startTimeUTC": "2026-12-07T18:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "COL",
+    "score": 2,
+    "sog": 36
+   },
+   "home": {
+    "abbr": "NYI",
+    "score": 1,
+    "sog": 28
+   },
+   "finalPeriod": "SO",
+   "goals": [
+    {
+     "id": "2026020482-447",
+     "side": "away",
+     "period": "2",
+     "clock": "01:40",
+     "timeRemaining": "18:20",
+     "x": 71,
+     "y": -1,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Nazem",
+      "last": "Kadri",
+      "name": "N. Kadri",
+      "number": 91,
+      "position": "C",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Cale",
+       "last": "Makar",
+       "name": "C. Makar",
+       "number": 8,
+       "position": "D"
+      },
+      {
+       "first": "Gabriel",
+       "last": "Landeskog",
+       "name": "G. Landeskog",
+       "number": 92,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Ilya",
+      "last": "Sorokin",
+      "name": "I. Sorokin",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/col-nyi-kadri-scores-goal-against-ilya-sorokin-6409392469112",
+     "highlightId": 6409392469112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020482-557",
+     "side": "home",
+     "period": "2",
+     "clock": "06:24",
+     "timeRemaining": "13:36",
+     "x": -82,
+     "y": -8,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Mitchell",
+      "last": "Chaffee",
+      "name": "M. Chaffee",
+      "number": 26,
+      "position": "R",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Tony",
+       "last": "DeAngelo",
+       "name": "T. DeAngelo",
+       "number": 77,
+       "position": "D"
+      },
+      {
+       "first": "Adam",
+       "last": "Pelech",
+       "name": "A. Pelech",
+       "number": 3,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Ilya",
+      "last": "Nabokov",
+      "name": "I. Nabokov",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/col-nyi-chaffee-scores-goal-against-ilya-nabokov-6409393245112",
+     "highlightId": 6409393245112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020482-1209",
+     "side": "away",
+     "period": "SO",
+     "clock": "00:00",
+     "timeRemaining": "00:00",
+     "x": -81,
+     "y": -1,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "1v0",
+     "situation": "0101",
+     "scorer": {
+      "first": "Cale",
+      "last": "Makar",
+      "name": "C. Makar",
+      "number": 8,
+      "position": "D",
+      "seasonGoals": null
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Ilya",
+      "last": "Sorokin",
+      "name": "I. Sorokin",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": 6409394348112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020483,
+   "date": "2026-12-07",
+   "venue": "Benchmark International Arena",
+   "startTimeUTC": "2026-12-08T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "CBJ",
+    "score": 2,
+    "sog": null
+   },
+   "home": {
+    "abbr": "TBL",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020483-201",
+     "side": "away",
+     "period": "1",
+     "clock": "07:45",
+     "timeRemaining": "12:15",
+     "x": -86,
+     "y": 3,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Charlie",
+      "last": "Coyle",
+      "name": "C. Coyle",
+      "number": 3,
+      "position": "C",
+      "seasonGoals": 7
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "A. Vasilevskiy",
+      "number": 88,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/cbj-tbl-coyle-scores-goal-against-andrei-vasilevskiy-6409404054112",
+     "highlightId": 6409404054112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020483-693",
+     "side": "away",
+     "period": "2",
+     "clock": "15:36",
+     "timeRemaining": "04:24",
+     "x": 87,
+     "y": -1,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Zach",
+      "last": "Werenski",
+      "name": "Z. Werenski",
+      "number": 8,
+      "position": "D",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Matthew",
+       "last": "Knies",
+       "name": "M. Knies",
+       "number": 89,
+       "position": "L"
+      },
+      {
+       "first": "Kent",
+       "last": "Johnson",
+       "name": "K. Johnson",
+       "number": 91,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "A. Vasilevskiy",
+      "number": 88,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020484,
+   "date": "2026-12-07",
+   "venue": "Madison Square Garden",
+   "startTimeUTC": "2026-12-08T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "NJD",
+    "score": 7,
+    "sog": null
+   },
+   "home": {
+    "abbr": "NYR",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020484-501",
+     "side": "away",
+     "period": "1",
+     "clock": "16:12",
+     "timeRemaining": "03:48",
+     "x": 83,
+     "y": 1,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Nico",
+      "last": "Hischier",
+      "name": "N. Hischier",
+      "number": 13,
+      "position": "C",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Luke",
+       "last": "Evangelista",
+       "name": "L. Evangelista",
+       "number": 77,
+       "position": "R"
+      },
+      {
+       "first": "Luke",
+       "last": "Hughes",
+       "name": "L. Hughes",
+       "number": 43,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112",
+     "highlightId": 6409404382112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-559",
+     "side": "home",
+     "period": "2",
+     "clock": "00:18",
+     "timeRemaining": "19:42",
+     "x": 84,
+     "y": 2,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "J.T.",
+      "last": "Miller",
+      "name": "J. Miller",
+      "number": 10,
+      "position": "C",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Mika",
+       "last": "Zibanejad",
+       "name": "M. Zibanejad",
+       "number": 93,
+       "position": "C"
+      },
+      {
+       "first": "Adam",
+       "last": "Fox",
+       "name": "A. Fox",
+       "number": 23,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Connor",
+      "last": "Hellebuyck",
+      "name": "C. Hellebuyck",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-579",
+     "side": "away",
+     "period": "2",
+     "clock": "01:41",
+     "timeRemaining": "18:19",
+     "x": -85,
+     "y": -2,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Luke",
+      "last": "Evangelista",
+      "name": "L. Evangelista",
+      "number": 77,
+      "position": "R",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      },
+      {
+       "first": "Nico",
+       "last": "Hischier",
+       "name": "N. Hischier",
+       "number": 13,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-616",
+     "side": "away",
+     "period": "2",
+     "clock": "04:16",
+     "timeRemaining": "15:44",
+     "x": -85,
+     "y": 0,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Timo",
+      "last": "Meier",
+      "name": "T. Meier",
+      "number": 28,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Jack",
+       "last": "Hughes",
+       "name": "J. Hughes",
+       "number": 86,
+       "position": "C"
+      },
+      {
+       "first": "Jonas",
+       "last": "Siegenthaler",
+       "name": "J. Siegenthaler",
+       "number": 71,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-666",
+     "side": "away",
+     "period": "2",
+     "clock": "07:53",
+     "timeRemaining": "12:07",
+     "x": -62,
+     "y": 15,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "4v4",
+     "situation": "1441",
+     "scorer": {
+      "first": "Jonas",
+      "last": "Siegenthaler",
+      "name": "J. Siegenthaler",
+      "number": 71,
+      "position": "D",
+      "seasonGoals": 1
+     },
+     "assists": [
+      {
+       "first": "Nico",
+       "last": "Hischier",
+       "name": "N. Hischier",
+       "number": 13,
+       "position": "C"
+      },
+      {
+       "first": "Luke",
+       "last": "Evangelista",
+       "name": "L. Evangelista",
+       "number": 77,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-502",
+     "side": "away",
+     "period": "2",
+     "clock": "08:08",
+     "timeRemaining": "11:52",
+     "x": -85,
+     "y": 8,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1431",
+     "scorer": {
+      "first": "Connor",
+      "last": "Brown",
+      "name": "C. Brown",
+      "number": 16,
+      "position": "R",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Nico",
+       "last": "Hischier",
+       "name": "N. Hischier",
+       "number": 13,
+       "position": "C"
+      },
+      {
+       "first": "Jack",
+       "last": "Hughes",
+       "name": "J. Hughes",
+       "number": 86,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 5,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-759",
+     "side": "away",
+     "period": "2",
+     "clock": "10:00",
+     "timeRemaining": "10:00",
+     "x": -78,
+     "y": -2,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jesper",
+      "last": "Boqvist",
+      "name": "J. Boqvist",
+      "number": 70,
+      "position": "C",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Timo",
+       "last": "Meier",
+       "name": "T. Meier",
+       "number": 28,
+       "position": "R"
+      },
+      {
+       "first": "Luke",
+       "last": "Evangelista",
+       "name": "L. Evangelista",
+       "number": 77,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 6,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020484-814",
+     "side": "away",
+     "period": "2",
+     "clock": "13:51",
+     "timeRemaining": "06:09",
+     "x": -71,
+     "y": 12,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Nico",
+      "last": "Hischier",
+      "name": "N. Hischier",
+      "number": 13,
+      "position": "C",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 7,
+      "home": 1
+     },
+     "highlight": null,
+     "highlightId": null,
      "goalInGame": 2
     }
    ]
