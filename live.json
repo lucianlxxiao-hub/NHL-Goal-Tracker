@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-08T12:24:23+00:00",
+  "generated": "2026-12-08T23:39:19+00:00",
   "games": 4,
   "goals": 25,
   "live": 0
@@ -187,7 +187,7 @@
    "home": {
     "abbr": "TBL",
     "score": 2,
-    "sog": 37
+    "sog": 36
    },
    "finalPeriod": "SO",
    "goals": [
