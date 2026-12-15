@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-14T06:00:00+00:00",
-  "games": 4,
-  "goals": 24,
-  "live": 0
+  "generated": "2026-12-15T00:41:54+00:00",
+  "games": 7,
+  "goals": 32,
+  "live": 2
  },
  "games": [
   {
@@ -21,7 +21,7 @@
    "away": {
     "abbr": "BOS",
     "score": 1,
-    "sog": 17
+    "sog": 16
    },
    "home": {
     "abbr": "CAR",
@@ -271,7 +271,7 @@
    "away": {
     "abbr": "CBJ",
     "score": 1,
-    "sog": 22
+    "sog": 23
    },
    "home": {
     "abbr": "NYR",
@@ -452,7 +452,7 @@
    "home": {
     "abbr": "TOR",
     "score": 3,
-    "sog": 23
+    "sog": 25
    },
    "finalPeriod": "REG",
    "goals": [
@@ -1264,6 +1264,429 @@
      "goalInGame": null
     }
    ]
+  },
+  {
+   "id": 2026020531,
+   "date": "2026-12-14",
+   "venue": "Canadian Tire Centre",
+   "startTimeUTC": "2026-12-14T19:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "BUF",
+    "score": 4,
+    "sog": 18
+   },
+   "home": {
+    "abbr": "OTT",
+    "score": 3,
+    "sog": 21
+   },
+   "finalPeriod": "OT",
+   "goals": [
+    {
+     "id": "2026020531-144",
+     "side": "home",
+     "period": "1",
+     "clock": "06:31",
+     "timeRemaining": "13:29",
+     "x": 82,
+     "y": -8,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Claude",
+      "last": "Giroux",
+      "name": "C. Giroux",
+      "number": 28,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Thomas",
+       "last": "Chabot",
+       "name": "T. Chabot",
+       "number": 72,
+       "position": "D"
+      },
+      {
+       "first": "Ridly",
+       "last": "Greig",
+       "name": "R. Greig",
+       "number": 71,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/buf-ott-giroux-scores-goal-against-colten-ellis-6409699100112",
+     "highlightId": 6409699100112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020531-150",
+     "side": "home",
+     "period": "1",
+     "clock": "06:46",
+     "timeRemaining": "13:14",
+     "x": 71,
+     "y": -17,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tim",
+      "last": "Stützle",
+      "name": "T. Stützle",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 18
+     },
+     "assists": [
+      {
+       "first": "Tyler",
+       "last": "Kleven",
+       "name": "T. Kleven",
+       "number": 43,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/buf-ott-stutzle-scores-goal-against-colten-ellis-6409698223112",
+     "highlightId": 6409698223112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020531-526",
+     "side": "away",
+     "period": "2",
+     "clock": "03:22",
+     "timeRemaining": "16:38",
+     "x": 33,
+     "y": 13,
+     "net": "R",
+     "shotType": "Slap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Rasmus",
+      "last": "Dahlin",
+      "name": "R. Dahlin",
+      "number": 26,
+      "position": "D",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Jiri",
+       "last": "Kulich",
+       "name": "J. Kulich",
+       "number": 20,
+       "position": "C"
+      },
+      {
+       "first": "Jason",
+       "last": "Zucker",
+       "name": "J. Zucker",
+       "number": 17,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Samuel",
+      "last": "Ersson",
+      "name": "S. Ersson",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/buf-ott-dahlin-scores-goal-against-samuel-ersson-6409700943112",
+     "highlightId": 6409700943112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020531-735",
+     "side": "home",
+     "period": "2",
+     "clock": "15:46",
+     "timeRemaining": "04:14",
+     "x": -63,
+     "y": -6,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tim",
+      "last": "Stützle",
+      "name": "T. Stützle",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 19
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/buf-ott-stutzle-scores-goal-against-colten-ellis-6409699563112",
+     "highlightId": 6409699563112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020531-783",
+     "side": "away",
+     "period": "2",
+     "clock": "18:34",
+     "timeRemaining": "01:26",
+     "x": 65,
+     "y": -12,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "SH",
+     "situation": "1451",
+     "scorer": {
+      "first": "Zach",
+      "last": "Benson",
+      "name": "Z. Benson",
+      "number": 6,
+      "position": "L",
+      "seasonGoals": 9
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Samuel",
+      "last": "Ersson",
+      "name": "S. Ersson",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/buf-ott-benson-scores-shg-against-samuel-ersson-6409703009112",
+     "highlightId": 6409703009112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020531-977",
+     "side": "away",
+     "period": "3",
+     "clock": "13:02",
+     "timeRemaining": "06:58",
+     "x": -76,
+     "y": -17,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jack",
+      "last": "Quinn",
+      "name": "J. Quinn",
+      "number": 22,
+      "position": "R",
+      "seasonGoals": 17
+     },
+     "assists": [
+      {
+       "first": "Zach",
+       "last": "Benson",
+       "name": "Z. Benson",
+       "number": 6,
+       "position": "L"
+      },
+      {
+       "first": "Josh",
+       "last": "Norris",
+       "name": "J. Norris",
+       "number": 9,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Samuel",
+      "last": "Ersson",
+      "name": "S. Ersson",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/buf-ott-quinn-scores-goal-against-samuel-ersson-6409703752112",
+     "highlightId": 6409703752112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020531-1099",
+     "side": "away",
+     "period": "OT",
+     "clock": "02:02",
+     "timeRemaining": "02:58",
+     "x": 55,
+     "y": -4,
+     "net": "R",
+     "shotType": "Shot",
+     "strength": "3v3",
+     "situation": "1331",
+     "scorer": {
+      "first": "Konsta",
+      "last": "Helenius",
+      "name": "K. Helenius",
+      "number": 94,
+      "position": "C",
+      "seasonGoals": 4
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Samuel",
+      "last": "Ersson",
+      "name": "S. Ersson",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/buf-ott-helenius-scores-goal-against-samuel-ersson-6409703064112",
+     "highlightId": 6409703064112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020532,
+   "date": "2026-12-14",
+   "venue": "Xfinity Mobile Arena",
+   "startTimeUTC": "2026-12-15T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "FLA",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020532-255",
+     "side": "home",
+     "period": "1",
+     "clock": "15:24",
+     "timeRemaining": "04:36",
+     "x": -79,
+     "y": -20,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Matvei",
+      "last": "Michkov",
+      "name": "M. Michkov",
+      "number": 39,
+      "position": "R",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Simon",
+       "last": "Benoit",
+       "name": "S. Benoit",
+       "number": 44,
+       "position": "D"
+      },
+      {
+       "first": "Noah",
+       "last": "Cates",
+       "name": "N. Cates",
+       "number": 27,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Akira",
+      "last": "Schmid",
+      "name": "A. Schmid",
+      "number": 40,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/fla-phi-michkov-scores-goal-against-akira-schmid-6409710536112",
+     "highlightId": 6409710536112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020533,
+   "date": "2026-12-14",
+   "venue": "Centre Bell",
+   "startTimeUTC": "2026-12-15T00:30:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "EDM",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "MTL",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": []
   }
  ]
 }
