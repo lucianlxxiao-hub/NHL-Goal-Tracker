@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-16T08:59:53+00:00",
+  "generated": "2026-12-16T19:17:55+00:00",
   "games": 11,
   "goals": 67,
   "live": 0
@@ -1024,7 +1024,7 @@
    "home": {
     "abbr": "PIT",
     "score": 6,
-    "sog": 23
+    "sog": 24
    },
    "finalPeriod": "REG",
    "goals": [
@@ -1436,12 +1436,12 @@
    "away": {
     "abbr": "CAR",
     "score": 8,
-    "sog": 28
+    "sog": 29
    },
    "home": {
     "abbr": "CBJ",
     "score": 2,
-    "sog": 16
+    "sog": 17
    },
    "finalPeriod": "REG",
    "goals": [
@@ -2115,7 +2115,7 @@
    "away": {
     "abbr": "WPG",
     "score": 2,
-    "sog": 32
+    "sog": 33
    },
    "home": {
     "abbr": "STL",
@@ -2274,7 +2274,7 @@
    "home": {
     "abbr": "NSH",
     "score": 2,
-    "sog": 32
+    "sog": 33
    },
    "finalPeriod": "REG",
    "goals": [
