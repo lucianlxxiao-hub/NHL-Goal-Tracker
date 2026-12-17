@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-17T06:49:22+00:00",
+  "generated": "2026-12-17T18:41:49+00:00",
   "games": 4,
   "goals": 28,
   "live": 0
@@ -331,7 +331,7 @@
    "home": {
     "abbr": "COL",
     "score": 5,
-    "sog": 42
+    "sog": 43
    },
    "finalPeriod": "REG",
    "goals": [
