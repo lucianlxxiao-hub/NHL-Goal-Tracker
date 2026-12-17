@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-16T19:17:55+00:00",
-  "games": 11,
-  "goals": 67,
-  "live": 0
+  "generated": "2026-12-17T00:57:43+00:00",
+  "games": 12,
+  "goals": 68,
+  "live": 1
  },
  "games": [
   {
@@ -2274,7 +2274,7 @@
    "home": {
     "abbr": "NSH",
     "score": 2,
-    "sog": 33
+    "sog": 34
    },
    "finalPeriod": "REG",
    "goals": [
@@ -3528,6 +3528,71 @@
      },
      "highlight": "https://nhl.com/video/wsh-dal-hutson-scores-goal-against-jake-oettinger-6409778040112",
      "highlightId": 6409778040112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020547,
+   "date": "2026-12-16",
+   "venue": "Xfinity Mobile Arena",
+   "startTimeUTC": "2026-12-17T00:30:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "NYR",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020547-85",
+     "side": "home",
+     "period": "1",
+     "clock": "02:22",
+     "timeRemaining": "17:38",
+     "x": -73,
+     "y": -11,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Matvei",
+      "last": "Michkov",
+      "name": "M. Michkov",
+      "number": 39,
+      "position": "R",
+      "seasonGoals": 16
+     },
+     "assists": [
+      {
+       "first": "Noah",
+       "last": "Cates",
+       "name": "N. Cates",
+       "number": 27,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Dylan",
+      "last": "Garand",
+      "name": "D. Garand",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/nyr-phi-michkov-scores-goal-against-dylan-garand-6409816802112",
+     "highlightId": 6409816802112,
      "goalInGame": null
     }
    ]
