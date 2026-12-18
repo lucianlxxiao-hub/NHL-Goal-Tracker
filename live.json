@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-18T18:25:34+00:00",
+  "generated": "2026-12-18T22:14:32+00:00",
   "games": 9,
-  "goals": 42,
-  "live": 1
+  "goals": 48,
+  "live": 0
  },
  "games": [
   {
@@ -2256,19 +2256,326 @@
    "date": "2026-12-18",
    "venue": "PSD Bank Dome",
    "startTimeUTC": "2026-12-18T18:00:00Z",
-   "state": "LIVE",
+   "state": "FINAL",
    "away": {
     "abbr": "CHI",
-    "score": 0,
-    "sog": null
+    "score": 5,
+    "sog": 30
    },
    "home": {
     "abbr": "OTT",
-    "score": 0,
-    "sog": null
+    "score": 1,
+    "sog": 23
    },
    "finalPeriod": "REG",
-   "goals": []
+   "goals": [
+    {
+     "id": "2026020560-2931930",
+     "side": "away",
+     "period": "1",
+     "clock": "15:56",
+     "timeRemaining": "04:04",
+     "x": -78,
+     "y": 19,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tyler",
+      "last": "Bertuzzi",
+      "name": "T. Bertuzzi",
+      "number": 59,
+      "position": "L",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Anton",
+       "last": "Frondell",
+       "name": "A. Frondell",
+       "number": 16,
+       "position": "C"
+      },
+      {
+       "first": "Sam",
+       "last": "Rinzel",
+       "name": "S. Rinzel",
+       "number": 6,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/chi-ott-bertuzzi-scores-goal-against-linus-ullmark-6409898903112",
+     "highlightId": 6409898903112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020560-2932255",
+     "side": "away",
+     "period": "3",
+     "clock": "01:30",
+     "timeRemaining": "18:30",
+     "x": -78,
+     "y": -1,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Oliver",
+      "last": "Moore",
+      "name": "O. Moore",
+      "number": 11,
+      "position": "C",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Frank",
+       "last": "Nazar",
+       "name": "F. Nazar",
+       "number": 91,
+       "position": "C"
+      },
+      {
+       "first": "Wyatt",
+       "last": "Kaiser",
+       "name": "W. Kaiser",
+       "number": 44,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/chi-ott-moore-scores-goal-against-linus-ullmark-6409904234112",
+     "highlightId": 6409904234112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020560-2933459",
+     "side": "away",
+     "period": "3",
+     "clock": "11:33",
+     "timeRemaining": "08:27",
+     "x": -78,
+     "y": -1,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Artyom",
+      "last": "Levshunov",
+      "name": "A. Levshunov",
+      "number": 55,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Cole",
+       "last": "Smith",
+       "name": "C. Smith",
+       "number": 22,
+       "position": "R"
+      },
+      {
+       "first": "Teuvo",
+       "last": "Teravainen",
+       "name": "T. Teravainen",
+       "number": 86,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/chi-ott-levshunov-scores-goal-against-linus-ullmark-6409903863112",
+     "highlightId": 6409903863112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020560-2933480",
+     "side": "home",
+     "period": "3",
+     "clock": "12:43",
+     "timeRemaining": "07:17",
+     "x": 57,
+     "y": -12,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Andre",
+      "last": "Burakovsky",
+      "name": "A. Burakovsky",
+      "number": 95,
+      "position": "L",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Michael",
+       "last": "Amadio",
+       "name": "M. Amadio",
+       "number": 22,
+       "position": "R"
+      },
+      {
+       "first": "Artem",
+       "last": "Zub",
+       "name": "A. Zub",
+       "number": 2,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "D. Commesso",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/chi-ott-burakovsky-scores-goal-against-drew-commesso-6409903869112",
+     "highlightId": 6409903869112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020560-2933588",
+     "side": "away",
+     "period": "3",
+     "clock": "17:16",
+     "timeRemaining": "02:44",
+     "x": -35,
+     "y": 5,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Oliver",
+      "last": "Moore",
+      "name": "O. Moore",
+      "number": 11,
+      "position": "C",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Frank",
+       "last": "Nazar",
+       "name": "F. Nazar",
+       "number": 91,
+       "position": "C"
+      },
+      {
+       "first": "Artyom",
+       "last": "Levshunov",
+       "name": "A. Levshunov",
+       "number": 55,
+       "position": "D"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 4,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/chi-ott-moore-scores-empty-net-goal-6409903657112",
+     "highlightId": 6409903657112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020560-2933625",
+     "side": "away",
+     "period": "3",
+     "clock": "19:59",
+     "timeRemaining": "00:01",
+     "x": -58,
+     "y": -4,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Teuvo",
+      "last": "Teravainen",
+      "name": "T. Teravainen",
+      "number": 86,
+      "position": "C",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Ian",
+       "last": "Cole",
+       "name": "I. Cole",
+       "number": 28,
+       "position": "D"
+      },
+      {
+       "first": "Ryan",
+       "last": "Greene",
+       "name": "R. Greene",
+       "number": 20,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 5,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/chi-ott-teravainen-scores-ppg-against-linus-ullmark-6409904175112",
+     "highlightId": 6409904175112,
+     "goalInGame": null
+    }
+   ]
   }
  ]
 }
