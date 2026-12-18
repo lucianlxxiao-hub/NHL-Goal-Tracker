@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-18T07:09:04+00:00",
-  "games": 8,
+  "generated": "2026-12-18T18:25:34+00:00",
+  "games": 9,
   "goals": 42,
-  "live": 0
+  "live": 1
  },
  "games": [
   {
@@ -441,7 +441,7 @@
    "home": {
     "abbr": "TBL",
     "score": 4,
-    "sog": 42
+    "sog": 41
    },
    "finalPeriod": "OT",
    "goals": [
@@ -806,7 +806,7 @@
    "away": {
     "abbr": "LAK",
     "score": 3,
-    "sog": 46
+    "sog": 45
    },
    "home": {
     "abbr": "PIT",
@@ -2250,6 +2250,25 @@
      "goalInGame": null
     }
    ]
+  },
+  {
+   "id": 2026020560,
+   "date": "2026-12-18",
+   "venue": "PSD Bank Dome",
+   "startTimeUTC": "2026-12-18T18:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "CHI",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "OTT",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": []
   }
  ]
 }
