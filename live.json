@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-19T06:15:41+00:00",
-  "games": 8,
-  "goals": 52,
-  "live": 0
+  "generated": "2026-12-19T19:59:42+00:00",
+  "games": 9,
+  "goals": 57,
+  "live": 1
  },
  "games": [
   {
@@ -2265,7 +2265,7 @@
      "x": 81,
      "y": 0,
      "net": "R",
-     "shotType": "Cradle",
+     "shotType": "Deflection",
      "strength": "EV",
      "situation": "1551",
      "scorer": {
@@ -2750,6 +2750,279 @@
      },
      "highlight": "https://nhl.com/video/nyi-vgk-barzal-scores-goal-against-carter-hart-6409926539112",
      "highlightId": 6409926539112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020568,
+   "date": "2026-12-19",
+   "venue": "Amerant Bank Arena",
+   "startTimeUTC": "2026-12-19T18:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "CGY",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "FLA",
+    "score": 4,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020568-116",
+     "side": "home",
+     "period": "1",
+     "clock": "04:18",
+     "timeRemaining": "15:42",
+     "x": -84,
+     "y": 1,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Matthew",
+      "last": "Tkachuk",
+      "name": "M. Tkachuk",
+      "number": 19,
+      "position": "L",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Seth",
+       "last": "Jones",
+       "name": "S. Jones",
+       "number": 3,
+       "position": "D"
+      },
+      {
+       "first": "Sam",
+       "last": "Bennett",
+       "name": "S. Bennett",
+       "number": 9,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/cgy-fla-tkachuk-scores-goal-against-devin-cooley-6409937296112",
+     "highlightId": 6409937296112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020568-275",
+     "side": "home",
+     "period": "1",
+     "clock": "15:21",
+     "timeRemaining": "04:39",
+     "x": -67,
+     "y": 17,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Carter",
+      "last": "Verhaeghe",
+      "name": "C. Verhaeghe",
+      "number": 23,
+      "position": "C",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Matthew",
+       "last": "Tkachuk",
+       "name": "M. Tkachuk",
+       "number": 19,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/cgy-fla-verhaeghe-scores-goal-against-devin-cooley-6409937788112",
+     "highlightId": 6409937788112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020568-308",
+     "side": "home",
+     "period": "1",
+     "clock": "17:13",
+     "timeRemaining": "02:47",
+     "x": -77,
+     "y": -5,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Sam",
+      "last": "Reinhart",
+      "name": "S. Reinhart",
+      "number": 13,
+      "position": "C",
+      "seasonGoals": 16
+     },
+     "assists": [
+      {
+       "first": "Brady",
+       "last": "Tkachuk",
+       "name": "B. Tkachuk",
+       "number": 8,
+       "position": "L"
+      },
+      {
+       "first": "Gustav",
+       "last": "Forsling",
+       "name": "G. Forsling",
+       "number": 42,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Devin",
+      "last": "Cooley",
+      "name": "D. Cooley",
+      "number": 1,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/cgy-fla-reinhart-scores-goal-against-devin-cooley-6409938292112",
+     "highlightId": 6409938292112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020568-435",
+     "side": "away",
+     "period": "2",
+     "clock": "01:59",
+     "timeRemaining": "18:01",
+     "x": -72,
+     "y": 7,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Matvei",
+      "last": "Gridin",
+      "name": "M. Gridin",
+      "number": 92,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Jonathan",
+       "last": "Huberdeau",
+       "name": "J. Huberdeau",
+       "number": 10,
+       "position": "L"
+      },
+      {
+       "first": "Martin",
+       "last": "Pospisil",
+       "name": "M. Pospisil",
+       "number": 76,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Jacob",
+      "last": "Markstrom",
+      "name": "J. Markstrom",
+      "number": 25,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/matvei-gridin-with-a-goal-vs-florida-panthers-6409939261112",
+     "highlightId": 6409939261112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020568-734",
+     "side": "home",
+     "period": "2",
+     "clock": "13:17",
+     "timeRemaining": "06:43",
+     "x": 74,
+     "y": -27,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Seth",
+      "last": "Jones",
+      "name": "S. Jones",
+      "number": 3,
+      "position": "D",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Aleksander",
+       "last": "Barkov",
+       "name": "A. Barkov",
+       "number": 16,
+       "position": "C"
+      },
+      {
+       "first": "Sam",
+       "last": "Reinhart",
+       "name": "S. Reinhart",
+       "number": 13,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Dustin",
+      "last": "Wolf",
+      "name": "D. Wolf",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/cgy-fla-jones-scores-goal-against-dustin-wolf-6409938599112",
+     "highlightId": 6409938599112,
      "goalInGame": null
     }
    ]
