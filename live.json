@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-18T22:14:32+00:00",
-  "games": 9,
-  "goals": 48,
-  "live": 0
+  "generated": "2026-12-19T01:17:01+00:00",
+  "games": 14,
+  "goals": 55,
+  "live": 5
  },
  "games": [
   {
@@ -2576,6 +2576,453 @@
      "goalInGame": null
     }
    ]
+  },
+  {
+   "id": 2026020561,
+   "date": "2026-12-18",
+   "venue": "Madison Square Garden",
+   "startTimeUTC": "2026-12-19T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "NSH",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "NYR",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020561-751",
+     "side": "away",
+     "period": "2",
+     "clock": "06:02",
+     "timeRemaining": "13:58",
+     "x": -90,
+     "y": 4,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "4v4",
+     "situation": "1441",
+     "scorer": {
+      "first": "Adam",
+      "last": "Wilsby",
+      "name": "A. Wilsby",
+      "number": 2,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Filip",
+       "last": "Forsberg",
+       "name": "F. Forsberg",
+       "number": 9,
+       "position": "L"
+      },
+      {
+       "first": "Brady",
+       "last": "Skjei",
+       "name": "B. Skjei",
+       "number": 76,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "J. Korpisalo",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020562,
+   "date": "2026-12-18",
+   "venue": "Xfinity Mobile Arena",
+   "startTimeUTC": "2026-12-19T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "DET",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 2,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020562-73",
+     "side": "away",
+     "period": "1",
+     "clock": "01:57",
+     "timeRemaining": "18:03",
+     "x": 66,
+     "y": 19,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "J.T.",
+      "last": "Compher",
+      "name": "J. Compher",
+      "number": 37,
+      "position": "L",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Keegan",
+       "last": "Kolesar",
+       "name": "K. Kolesar",
+       "number": 55,
+       "position": "R"
+      },
+      {
+       "first": "Kirby",
+       "last": "Dach",
+       "name": "K. Dach",
+       "number": 17,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joseph",
+      "last": "Woll",
+      "name": "J. Woll",
+      "number": 53,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/det-phi-compher-scores-goal-against-joseph-woll-6409913305112",
+     "highlightId": 6409913305112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020562-338",
+     "side": "home",
+     "period": "1",
+     "clock": "17:14",
+     "timeRemaining": "02:46",
+     "x": -63,
+     "y": 15,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Christian",
+      "last": "Dvorak",
+      "name": "C. Dvorak",
+      "number": 22,
+      "position": "C",
+      "seasonGoals": 7
+     },
+     "assists": [],
+     "goalie": {
+      "first": "John",
+      "last": "Gibson",
+      "name": "J. Gibson",
+      "number": 36,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-phi-dvorak-scores-goal-against-john-gibson-6409915523112",
+     "highlightId": 6409915523112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020562-352",
+     "side": "home",
+     "period": "2",
+     "clock": "03:22",
+     "timeRemaining": "16:38",
+     "x": 78,
+     "y": -2,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Denver",
+      "last": "Barkey",
+      "name": "D. Barkey",
+      "number": 86,
+      "position": "C",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Cole",
+       "last": "Knuble",
+       "name": "C. Knuble",
+       "number": 54,
+       "position": "R"
+      },
+      {
+       "first": "Jamie",
+       "last": "Drysdale",
+       "name": "J. Drysdale",
+       "number": 9,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "John",
+      "last": "Gibson",
+      "name": "J. Gibson",
+      "number": 36,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/det-phi-barkey-scores-goal-against-john-gibson-6409915563112",
+     "highlightId": 6409915563112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020563,
+   "date": "2026-12-18",
+   "venue": "PPG Paints Arena",
+   "startTimeUTC": "2026-12-19T00:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "SEA",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 2,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020563-88",
+     "side": "home",
+     "period": "1",
+     "clock": "02:41",
+     "timeRemaining": "17:19",
+     "x": 85,
+     "y": 6,
+     "net": "R",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Hendrix",
+      "last": "Lapierre",
+      "name": "H. Lapierre",
+      "number": 22,
+      "position": "C",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Elmer",
+       "last": "Soderblom",
+       "name": "E. Soderblom",
+       "number": 25,
+       "position": "L"
+      },
+      {
+       "first": "Nick",
+       "last": "Robertson",
+       "name": "N. Robertson",
+       "number": 14,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Joey",
+      "last": "Daccord",
+      "name": "J. Daccord",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/sea-pit-lapierre-scores-goal-against-joey-daccord-6409911830112",
+     "highlightId": 6409911830112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020563-215",
+     "side": "away",
+     "period": "1",
+     "clock": "11:03",
+     "timeRemaining": "08:57",
+     "x": -85,
+     "y": 5,
+     "net": "L",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jordan",
+      "last": "Eberle",
+      "name": "J. Eberle",
+      "number": 7,
+      "position": "R",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Kaapo",
+       "last": "Kakko",
+       "name": "K. Kakko",
+       "number": 84,
+       "position": "R"
+      },
+      {
+       "first": "Matty",
+       "last": "Beniers",
+       "name": "M. Beniers",
+       "number": 10,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Arturs",
+      "last": "Silovs",
+      "name": "A. Silovs",
+      "number": 37,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/sea-pit-eberle-scores-goal-against-arturs-silovs-6409915319112",
+     "highlightId": 6409915319112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020563-301",
+     "side": "home",
+     "period": "1",
+     "clock": "14:00",
+     "timeRemaining": "06:00",
+     "x": 59,
+     "y": 5,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tommy",
+      "last": "Novak",
+      "name": "T. Novak",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Kris",
+       "last": "Letang",
+       "name": "K. Letang",
+       "number": 58,
+       "position": "D"
+      },
+      {
+       "first": "Samuel",
+       "last": "Girard",
+       "name": "S. Girard",
+       "number": 49,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Joey",
+      "last": "Daccord",
+      "name": "J. Daccord",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/sea-pit-novak-scores-goal-against-joey-daccord-6409913774112",
+     "highlightId": 6409913774112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020559,
+   "date": "2026-12-18",
+   "venue": "KeyBank Center",
+   "startTimeUTC": "2026-12-19T00:30:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "MTL",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "BUF",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": []
+  },
+  {
+   "id": 2026020564,
+   "date": "2026-12-18",
+   "venue": "Grand Casino Arena",
+   "startTimeUTC": "2026-12-19T01:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "ANA",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "MIN",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": []
   }
  ]
 }
