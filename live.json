@@ -6,9 +6,9 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-19T19:59:42+00:00",
-  "games": 9,
-  "goals": 57,
+  "generated": "2026-12-19T22:46:21+00:00",
+  "games": 11,
+  "goals": 67,
   "live": 1
  },
  "games": [
@@ -2755,20 +2755,376 @@
    ]
   },
   {
+   "id": 2026020567,
+   "date": "2026-12-19",
+   "venue": "Prudential Center",
+   "startTimeUTC": "2026-12-19T17:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "BOS",
+    "score": 2,
+    "sog": 29
+   },
+   "home": {
+    "abbr": "NJD",
+    "score": 5,
+    "sog": 39
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020567-107",
+     "side": "away",
+     "period": "1",
+     "clock": "04:24",
+     "timeRemaining": "15:36",
+     "x": -71,
+     "y": 12,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "JJ",
+      "last": "Peterka",
+      "name": "J. Peterka",
+      "number": 10,
+      "position": "R",
+      "seasonGoals": 11
+     },
+     "assists": [
+      {
+       "first": "Morgan",
+       "last": "Geekie",
+       "name": "M. Geekie",
+       "number": 39,
+       "position": "C"
+      },
+      {
+       "first": "Charlie",
+       "last": "McAvoy",
+       "name": "C. McAvoy",
+       "number": 73,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/j-j-peterka-with-a-powerplay-goal-vs-new-jersey-devils-6409934883112",
+     "highlightId": 6409934883112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-271",
+     "side": "home",
+     "period": "1",
+     "clock": "09:20",
+     "timeRemaining": "10:40",
+     "x": 65,
+     "y": -17,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Arseny",
+      "last": "Gritsyuk",
+      "name": "A. Gritsyuk",
+      "number": 81,
+      "position": "R",
+      "seasonGoals": 15
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Michael",
+      "last": "DiPietro",
+      "name": "M. DiPietro",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/bos-njd-gritsyuk-scores-goal-against-michael-dipietro-6409936545112",
+     "highlightId": 6409936545112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-327",
+     "side": "home",
+     "period": "1",
+     "clock": "12:35",
+     "timeRemaining": "07:25",
+     "x": 72,
+     "y": -2,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Nico",
+      "last": "Hischier",
+      "name": "N. Hischier",
+      "number": 13,
+      "position": "C",
+      "seasonGoals": 19
+     },
+     "assists": [
+      {
+       "first": "Luke",
+       "last": "Hughes",
+       "name": "L. Hughes",
+       "number": 43,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Michael",
+      "last": "DiPietro",
+      "name": "M. DiPietro",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/bos-njd-hischier-scores-ppg-against-michael-dipietro-6409935303112",
+     "highlightId": 6409935303112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-353",
+     "side": "home",
+     "period": "2",
+     "clock": "07:24",
+     "timeRemaining": "12:36",
+     "x": -85,
+     "y": -7,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Anthony",
+      "last": "Mantha",
+      "name": "A. Mantha",
+      "number": 39,
+      "position": "R",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Timo",
+       "last": "Meier",
+       "name": "T. Meier",
+       "number": 28,
+       "position": "R"
+      },
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Michael",
+      "last": "DiPietro",
+      "name": "M. DiPietro",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/bos-njd-mantha-scores-ppg-against-michael-dipietro-6409936206112",
+     "highlightId": 6409936206112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-756",
+     "side": "home",
+     "period": "2",
+     "clock": "16:42",
+     "timeRemaining": "03:18",
+     "x": -30,
+     "y": 5,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Luke",
+      "last": "Hughes",
+      "name": "L. Hughes",
+      "number": 43,
+      "position": "D",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Jonas",
+       "last": "Siegenthaler",
+       "name": "J. Siegenthaler",
+       "number": 71,
+       "position": "D"
+      },
+      {
+       "first": "Arseny",
+       "last": "Gritsyuk",
+       "name": "A. Gritsyuk",
+       "number": 81,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Michael",
+      "last": "DiPietro",
+      "name": "M. DiPietro",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/bos-njd-hughes-scores-goal-against-michael-dipietro-6409937107112",
+     "highlightId": 6409937107112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-1033",
+     "side": "away",
+     "period": "3",
+     "clock": "16:39",
+     "timeRemaining": "03:21",
+     "x": -57,
+     "y": 15,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jonathan",
+      "last": "Aspirot",
+      "name": "J. Aspirot",
+      "number": 45,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "David",
+       "last": "Pastrnak",
+       "name": "D. Pastrnak",
+       "number": 88,
+       "position": "R"
+      },
+      {
+       "first": "Casey",
+       "last": "Mittelstadt",
+       "name": "C. Mittelstadt",
+       "number": 11,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Jake",
+      "last": "Allen",
+      "name": "J. Allen",
+      "number": 34,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/bos-njd-aspirot-scores-goal-against-jake-allen-6409938904112",
+     "highlightId": 6409938904112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020567-1074",
+     "side": "home",
+     "period": "3",
+     "clock": "19:51",
+     "timeRemaining": "00:09",
+     "x": 89,
+     "y": 13,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "0651",
+     "scorer": {
+      "first": "Jack",
+      "last": "Hughes",
+      "name": "J. Hughes",
+      "number": 86,
+      "position": "C",
+      "seasonGoals": 17
+     },
+     "assists": [
+      {
+       "first": "Timo",
+       "last": "Meier",
+       "name": "T. Meier",
+       "number": 28,
+       "position": "R"
+      },
+      {
+       "first": "Connor",
+       "last": "Brown",
+       "name": "C. Brown",
+       "number": 16,
+       "position": "R"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 2,
+      "home": 5
+     },
+     "highlight": "https://nhl.com/video/bos-njd-hughes-scores-empty-net-goal-6409938124112",
+     "highlightId": 6409938124112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
    "id": 2026020568,
    "date": "2026-12-19",
    "venue": "Amerant Bank Arena",
    "startTimeUTC": "2026-12-19T18:00:00Z",
-   "state": "LIVE",
+   "state": "FINAL",
    "away": {
     "abbr": "CGY",
     "score": 1,
-    "sog": null
+    "sog": 31
    },
    "home": {
     "abbr": "FLA",
     "score": 4,
-    "sog": null
+    "sog": 29
    },
    "finalPeriod": "REG",
    "goals": [
@@ -3023,6 +3379,167 @@
      },
      "highlight": "https://nhl.com/video/cgy-fla-jones-scores-goal-against-dustin-wolf-6409938599112",
      "highlightId": 6409938599112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020569,
+   "date": "2026-12-19",
+   "venue": "Rogers Place",
+   "startTimeUTC": "2026-12-19T20:30:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "UTA",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "EDM",
+    "score": 2,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020569-225",
+     "side": "home",
+     "period": "1",
+     "clock": "08:25",
+     "timeRemaining": "11:35",
+     "x": 84,
+     "y": 4,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Mathieu",
+      "last": "Joseph",
+      "name": "M. Joseph",
+      "number": 21,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Alex",
+       "last": "Formenton",
+       "name": "A. Formenton",
+       "number": 26,
+       "position": "L"
+      },
+      {
+       "first": "Jason",
+       "last": "Dickinson",
+       "name": "J. Dickinson",
+       "number": 16,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Karel",
+      "last": "Vejmelka",
+      "name": "K. Vejmelka",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/uta-edm-joseph-scores-goal-against-karel-vejmelka-6409940029112",
+     "highlightId": 6409940029112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020569-744",
+     "side": "home",
+     "period": "2",
+     "clock": "17:16",
+     "timeRemaining": "02:44",
+     "x": -63,
+     "y": -18,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Evan",
+      "last": "Bouchard",
+      "name": "E. Bouchard",
+      "number": 2,
+      "position": "D",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Connor",
+       "last": "McDavid",
+       "name": "C. McDavid",
+       "number": 97,
+       "position": "C"
+      },
+      {
+       "first": "Leon",
+       "last": "Draisaitl",
+       "name": "L. Draisaitl",
+       "number": 29,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Karel",
+      "last": "Vejmelka",
+      "name": "K. Vejmelka",
+      "number": 70,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/uta-edm-bouchard-scores-ppg-against-karel-vejmelka-6409942296112",
+     "highlightId": 6409942296112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020569-846",
+     "side": "away",
+     "period": "3",
+     "clock": "04:19",
+     "timeRemaining": "15:41",
+     "x": -85,
+     "y": 4,
+     "net": "L",
+     "shotType": "Shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "John",
+      "last": "Marino",
+      "name": "J. Marino",
+      "number": 6,
+      "position": "D",
+      "seasonGoals": 3
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Tristan",
+      "last": "Jarry",
+      "name": "T. Jarry",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": null,
+     "highlightId": null,
      "goalInGame": null
     }
    ]
