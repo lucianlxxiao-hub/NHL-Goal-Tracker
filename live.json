@@ -6,9 +6,9 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-20T06:47:36+00:00",
-  "games": 9,
-  "goals": 57,
+  "generated": "2026-12-20T17:31:50+00:00",
+  "games": 10,
+  "goals": 64,
   "live": 0
  },
  "games": [
@@ -2954,6 +2954,377 @@
      },
      "highlight": "https://nhl.com/video/sjs-van-lund-scores-goal-against-leevi-merilainen-6409950588112",
      "highlightId": 6409950588112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020577,
+   "date": "2026-12-20",
+   "venue": "PSD Bank Dome",
+   "startTimeUTC": "2026-12-20T13:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "OTT",
+    "score": 5,
+    "sog": 28
+   },
+   "home": {
+    "abbr": "CHI",
+    "score": 2,
+    "sog": 29
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020577-123",
+     "side": "away",
+     "period": "1",
+     "clock": "05:18",
+     "timeRemaining": "14:42",
+     "x": 54,
+     "y": 8,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Jordan",
+      "last": "Spence",
+      "name": "J. Spence",
+      "number": 10,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Drake",
+       "last": "Batherson",
+       "name": "D. Batherson",
+       "number": 19,
+       "position": "R"
+      },
+      {
+       "first": "Thomas",
+       "last": "Chabot",
+       "name": "T. Chabot",
+       "number": 72,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "D. Commesso",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/ott-chi-spence-scores-goal-against-drew-commesso-6409956925112",
+     "highlightId": 6409956925112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020577-204",
+     "side": "away",
+     "period": "1",
+     "clock": "07:14",
+     "timeRemaining": "12:46",
+     "x": 54,
+     "y": 7,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Drake",
+      "last": "Batherson",
+      "name": "D. Batherson",
+      "number": 19,
+      "position": "R",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Tim",
+       "last": "Stützle",
+       "name": "T. Stützle",
+       "number": 18,
+       "position": "C"
+      },
+      {
+       "first": "Jake",
+       "last": "Sanderson",
+       "name": "J. Sanderson",
+       "number": 85,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "D. Commesso",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/ott-chi-batherson-scores-ppg-against-drew-commesso-6409955096112",
+     "highlightId": 6409955096112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020577-2611509",
+     "side": "away",
+     "period": "2",
+     "clock": "18:15",
+     "timeRemaining": "01:45",
+     "x": -78,
+     "y": -2,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Michael",
+      "last": "Amadio",
+      "name": "M. Amadio",
+      "number": 22,
+      "position": "R",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Fabian",
+       "last": "Zetterlund",
+       "name": "F. Zetterlund",
+       "number": 20,
+       "position": "L"
+      },
+      {
+       "first": "Ridly",
+       "last": "Greig",
+       "name": "R. Greig",
+       "number": 71,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "D. Commesso",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/ott-chi-amadio-scores-goal-against-drew-commesso-6409958849112",
+     "highlightId": 6409958849112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020577-2612651",
+     "side": "away",
+     "period": "3",
+     "clock": "05:39",
+     "timeRemaining": "14:21",
+     "x": 86,
+     "y": -6,
+     "net": "R",
+     "shotType": "Wrap-around",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Drake",
+      "last": "Batherson",
+      "name": "D. Batherson",
+      "number": 19,
+      "position": "R",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Tyler",
+       "last": "Kleven",
+       "name": "T. Kleven",
+       "number": 43,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "D. Commesso",
+      "number": 33,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/ott-chi-batherson-scores-goal-against-drew-commesso-6409956408112",
+     "highlightId": 6409956408112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020577-2611653",
+     "side": "home",
+     "period": "3",
+     "clock": "07:57",
+     "timeRemaining": "12:03",
+     "x": -54,
+     "y": 10,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Sam",
+      "last": "Rinzel",
+      "name": "S. Rinzel",
+      "number": 6,
+      "position": "D",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Jordan",
+       "last": "Greenway",
+       "name": "J. Greenway",
+       "number": 12,
+       "position": "L"
+      },
+      {
+       "first": "Ryan",
+       "last": "Greene",
+       "name": "R. Greene",
+       "number": 20,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/ott-chi-rinzel-scores-goal-against-linus-ullmark-6409958591112",
+     "highlightId": 6409958591112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020577-2611776",
+     "side": "home",
+     "period": "3",
+     "clock": "17:55",
+     "timeRemaining": "02:05",
+     "x": -70,
+     "y": 18,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "6v5",
+     "situation": "1560",
+     "scorer": {
+      "first": "Oliver",
+      "last": "Moore",
+      "name": "O. Moore",
+      "number": 11,
+      "position": "C",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Ryan",
+       "last": "Donato",
+       "name": "R. Donato",
+       "number": 8,
+       "position": "C"
+      },
+      {
+       "first": "Teuvo",
+       "last": "Teravainen",
+       "name": "T. Teravainen",
+       "number": 86,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Linus",
+      "last": "Ullmark",
+      "name": "L. Ullmark",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/ott-chi-moore-scores-goal-against-linus-ullmark-6409959663112",
+     "highlightId": 6409959663112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020577-2611786",
+     "side": "away",
+     "period": "3",
+     "clock": "18:53",
+     "timeRemaining": "01:07",
+     "x": 75,
+     "y": -7,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Tim",
+      "last": "Stützle",
+      "name": "T. Stützle",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 20
+     },
+     "assists": [
+      {
+       "first": "Claude",
+       "last": "Giroux",
+       "name": "C. Giroux",
+       "number": 28,
+       "position": "R"
+      },
+      {
+       "first": "Tyler",
+       "last": "Kleven",
+       "name": "T. Kleven",
+       "number": 43,
+       "position": "D"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 5,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/tim-stutzle-with-a-goal-vs-chicago-blackhawks-6409959967112",
+     "highlightId": 6409959967112,
      "goalInGame": null
     }
    ]
