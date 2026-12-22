@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-22T07:55:49+00:00",
+  "generated": "2026-12-22T20:54:02+00:00",
   "games": 5,
   "goals": 33,
   "live": 0
@@ -190,7 +190,7 @@
    "away": {
     "abbr": "STL",
     "score": 7,
-    "sog": 28
+    "sog": 29
    },
    "home": {
     "abbr": "FLA",
