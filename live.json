@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-23T06:37:44+00:00",
+  "generated": "2026-12-23T19:58:29+00:00",
   "games": 11,
   "goals": 73,
   "live": 0
@@ -1543,7 +1543,15 @@
       "position": "C",
       "seasonGoals": 11
      },
-     "assists": [],
+     "assists": [
+      {
+       "first": "Zach",
+       "last": "Werenski",
+       "name": "Z. Werenski",
+       "number": 8,
+       "position": "D"
+      }
+     ],
      "goalie": {
       "first": "Jacob",
       "last": "Fowler",
