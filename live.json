@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-27T07:51:04+00:00",
-  "games": 11,
-  "goals": 66,
-  "live": 0
+  "generated": "2026-12-27T22:51:16+00:00",
+  "games": 12,
+  "goals": 68,
+  "live": 1
  },
  "games": [
   {
@@ -3483,6 +3483,115 @@
      },
      "highlight": "https://nhl.com/video/celebrini-scores-shootout-winner-against-golden-knights-6410216838112",
      "highlightId": 6410216838112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020614,
+   "date": "2026-12-27",
+   "venue": "Enterprise Center",
+   "startTimeUTC": "2026-12-27T22:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "NYR",
+    "score": 2,
+    "sog": null
+   },
+   "home": {
+    "abbr": "STL",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020614-196",
+     "side": "away",
+     "period": "1",
+     "clock": "10:08",
+     "timeRemaining": "09:52",
+     "x": -34,
+     "y": -40,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Scott",
+      "last": "Morrow",
+      "name": "S. Morrow",
+      "number": 60,
+      "position": "D",
+      "seasonGoals": 2
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Joel",
+      "last": "Hofer",
+      "name": "J. Hofer",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/nyr-stl-morrow-scores-goal-against-joel-hofer-6410226149112",
+     "highlightId": 6410226149112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020614-323",
+     "side": "away",
+     "period": "1",
+     "clock": "14:57",
+     "timeRemaining": "05:03",
+     "x": -85,
+     "y": 4,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Pavel",
+      "last": "Dorofeyev",
+      "name": "P. Dorofeyev",
+      "number": 16,
+      "position": "R",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Tye",
+       "last": "Kartye",
+       "name": "T. Kartye",
+       "number": 24,
+       "position": "L"
+      },
+      {
+       "first": "J.T.",
+       "last": "Miller",
+       "name": "J. Miller",
+       "number": 10,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Joel",
+      "last": "Hofer",
+      "name": "J. Hofer",
+      "number": 30,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/nyr-stl-dorofeyev-scores-goal-against-joel-hofer-6410226637112",
+     "highlightId": 6410226637112,
      "goalInGame": null
     }
    ]
