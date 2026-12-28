@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-28T10:02:07+00:00",
-  "games": 7,
-  "goals": 37,
-  "live": 0
+  "generated": "2026-12-28T20:41:22+00:00",
+  "games": 8,
+  "goals": 41,
+  "live": 1
  },
  "games": [
   {
@@ -559,7 +559,7 @@
    "home": {
     "abbr": "CBJ",
     "score": 3,
-    "sog": 28
+    "sog": 29
    },
    "finalPeriod": "OT",
    "goals": [
@@ -1989,6 +1989,234 @@
      "highlight": "https://nhl.com/video/col-ana-mackinnon-scores-goal-against-lukas-dostal-6410233555112",
      "highlightId": 6410233555112,
      "goalInGame": 2
+    }
+   ]
+  },
+  {
+   "id": 2026020619,
+   "date": "2026-12-28",
+   "venue": "Grand Casino Arena",
+   "startTimeUTC": "2026-12-28T19:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "VGK",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "MIN",
+    "score": 3,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020619-232",
+     "side": "home",
+     "period": "1",
+     "clock": "12:53",
+     "timeRemaining": "07:07",
+     "x": -87,
+     "y": 4,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "SH",
+     "situation": "1541",
+     "scorer": {
+      "first": "Marcus",
+      "last": "Foligno",
+      "name": "M. Foligno",
+      "number": 17,
+      "position": "L",
+      "seasonGoals": 3
+     },
+     "assists": [
+      {
+       "first": "Danila",
+       "last": "Yurov",
+       "name": "D. Yurov",
+       "number": 22,
+       "position": "R"
+      },
+      {
+       "first": "Matt",
+       "last": "Kiersted",
+       "name": "M. Kiersted",
+       "number": 26,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/vgk-min-foligno-scores-shg-against-carter-hart-6410253039112",
+     "highlightId": 6410253039112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-605",
+     "side": "home",
+     "period": "2",
+     "clock": "07:05",
+     "timeRemaining": "12:55",
+     "x": 77,
+     "y": 7,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Rieger",
+      "last": "Lorenz",
+      "name": "R. Lorenz",
+      "number": 61,
+      "position": "L",
+      "seasonGoals": 1
+     },
+     "assists": [
+      {
+       "first": "Ryan",
+       "last": "Hartman",
+       "name": "R. Hartman",
+       "number": 38,
+       "position": "R"
+      },
+      {
+       "first": "Matt",
+       "last": "Kiersted",
+       "name": "M. Kiersted",
+       "number": 26,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/rieger-lorenz-with-a-goal-vs-vegas-golden-knights-6410255502112",
+     "highlightId": 6410255502112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-688",
+     "side": "away",
+     "period": "2",
+     "clock": "13:29",
+     "timeRemaining": "06:31",
+     "x": -83,
+     "y": -1,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "PP",
+     "situation": "1541",
+     "scorer": {
+      "first": "Mark",
+      "last": "Stone",
+      "name": "M. Stone",
+      "number": 61,
+      "position": "R",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Jack",
+       "last": "Eichel",
+       "name": "J. Eichel",
+       "number": 9,
+       "position": "C"
+      },
+      {
+       "first": "Mitch",
+       "last": "Marner",
+       "name": "M. Marner",
+       "number": 93,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Filip",
+      "last": "Gustavsson",
+      "name": "F. Gustavsson",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/vgk-min-stone-scores-ppg-against-filip-gustavsson-6410254635112",
+     "highlightId": 6410254635112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-745",
+     "side": "home",
+     "period": "2",
+     "clock": "18:04",
+     "timeRemaining": "01:56",
+     "x": 73,
+     "y": -7,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Maxim",
+      "last": "Shabanov",
+      "name": "M. Shabanov",
+      "number": 49,
+      "position": "R",
+      "seasonGoals": 13
+     },
+     "assists": [
+      {
+       "first": "Matt",
+       "last": "Boldy",
+       "name": "M. Boldy",
+       "number": 12,
+       "position": "L"
+      },
+      {
+       "first": "Kirill",
+       "last": "Kaprizov",
+       "name": "K. Kaprizov",
+       "number": 97,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 3
+     },
+     "highlight": null,
+     "highlightId": null,
+     "goalInGame": null
     }
    ]
   }
