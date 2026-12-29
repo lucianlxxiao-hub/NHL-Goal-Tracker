@@ -6,9 +6,9 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-28T20:41:22+00:00",
-  "games": 8,
-  "goals": 41,
+  "generated": "2026-12-29T03:12:32+00:00",
+  "games": 10,
+  "goals": 54,
   "live": 1
  },
  "games": [
@@ -1997,18 +1997,18 @@
    "date": "2026-12-28",
    "venue": "Grand Casino Arena",
    "startTimeUTC": "2026-12-28T19:00:00Z",
-   "state": "LIVE",
+   "state": "FINAL",
    "away": {
     "abbr": "VGK",
-    "score": 1,
-    "sog": null
+    "score": 3,
+    "sog": 20
    },
    "home": {
     "abbr": "MIN",
-    "score": 3,
-    "sog": null
+    "score": 4,
+    "sog": 28
    },
-   "finalPeriod": "REG",
+   "finalPeriod": "OT",
    "goals": [
     {
      "id": "2026020619-232",
@@ -2214,8 +2214,660 @@
       "away": 1,
       "home": 3
      },
-     "highlight": null,
-     "highlightId": null,
+     "highlight": "https://nhl.com/video/vgk-min-shabanov-scores-ppg-against-carter-hart-6410255324112",
+     "highlightId": 6410255324112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-857",
+     "side": "away",
+     "period": "3",
+     "clock": "06:55",
+     "timeRemaining": "13:05",
+     "x": 83,
+     "y": -3,
+     "net": "R",
+     "shotType": "Deflection",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "William",
+      "last": "Karlsson",
+      "name": "W. Karlsson",
+      "number": 71,
+      "position": "C",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Shea",
+       "last": "Theodore",
+       "name": "S. Theodore",
+       "number": 27,
+       "position": "D"
+      },
+      {
+       "first": "Mark",
+       "last": "Stone",
+       "name": "M. Stone",
+       "number": 61,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Filip",
+      "last": "Gustavsson",
+      "name": "F. Gustavsson",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/vgk-min-karlsson-scores-goal-against-filip-gustavsson-6410257395112",
+     "highlightId": 6410257395112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-981",
+     "side": "away",
+     "period": "3",
+     "clock": "16:20",
+     "timeRemaining": "03:40",
+     "x": 82,
+     "y": 4,
+     "net": "R",
+     "shotType": "Backhand",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Braeden",
+      "last": "Bowman",
+      "name": "B. Bowman",
+      "number": 42,
+      "position": "R",
+      "seasonGoals": 7
+     },
+     "assists": [
+      {
+       "first": "Tomas",
+       "last": "Hertl",
+       "name": "T. Hertl",
+       "number": 48,
+       "position": "C"
+      },
+      {
+       "first": "Raphael",
+       "last": "Lavoie",
+       "name": "R. Lavoie",
+       "number": 36,
+       "position": "C"
+      }
+     ],
+     "goalie": {
+      "first": "Filip",
+      "last": "Gustavsson",
+      "name": "F. Gustavsson",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/vgk-min-bowman-scores-goal-against-filip-gustavsson-6410256632112",
+     "highlightId": 6410256632112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020619-1039",
+     "side": "home",
+     "period": "OT",
+     "clock": "00:32",
+     "timeRemaining": "04:28",
+     "x": 82,
+     "y": 6,
+     "net": "R",
+     "shotType": "Snap shot",
+     "strength": "3v3",
+     "situation": "1331",
+     "scorer": {
+      "first": "Matt",
+      "last": "Boldy",
+      "name": "M. Boldy",
+      "number": 12,
+      "position": "L",
+      "seasonGoals": 19
+     },
+     "assists": [
+      {
+       "first": "Quinn",
+       "last": "Hughes",
+       "name": "Q. Hughes",
+       "number": 43,
+       "position": "D"
+      },
+      {
+       "first": "Kirill",
+       "last": "Kaprizov",
+       "name": "K. Kaprizov",
+       "number": 97,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Carter",
+      "last": "Hart",
+      "name": "C. Hart",
+      "number": 79,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 4
+     },
+     "highlight": "https://nhl.com/video/vgk-min-boldy-scores-goal-against-carter-hart-6410257033112",
+     "highlightId": 6410257033112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020620,
+   "date": "2026-12-28",
+   "venue": "KeyBank Center",
+   "startTimeUTC": "2026-12-29T00:00:00Z",
+   "state": "FINAL",
+   "away": {
+    "abbr": "DET",
+    "score": 6,
+    "sog": 25
+   },
+   "home": {
+    "abbr": "BUF",
+    "score": 2,
+    "sog": 29
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020620-587",
+     "side": "home",
+     "period": "2",
+     "clock": "09:04",
+     "timeRemaining": "10:56",
+     "x": -62,
+     "y": 6,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Tage",
+      "last": "Thompson",
+      "name": "T. Thompson",
+      "number": 72,
+      "position": "C",
+      "seasonGoals": 24
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Michal",
+      "last": "Postava",
+      "name": "M. Postava",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-buf-thompson-scores-goal-against-michal-postava-6410263389112",
+     "highlightId": 6410263389112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-735",
+     "side": "away",
+     "period": "2",
+     "clock": "16:25",
+     "timeRemaining": "03:35",
+     "x": 77,
+     "y": 23,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Lucas",
+      "last": "Raymond",
+      "name": "L. Raymond",
+      "number": 23,
+      "position": "L",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Alex",
+       "last": "DeBrincat",
+       "name": "A. DeBrincat",
+       "number": 93,
+       "position": "R"
+      },
+      {
+       "first": "Michal",
+       "last": "Postava",
+       "name": "M. Postava",
+       "number": 35,
+       "position": "G"
+      }
+     ],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-buf-raymond-scores-goal-against-colten-ellis-6410264684112",
+     "highlightId": 6410264684112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-746",
+     "side": "away",
+     "period": "2",
+     "clock": "17:17",
+     "timeRemaining": "02:43",
+     "x": 69,
+     "y": -17,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Marco",
+      "last": "Kasper",
+      "name": "M. Kasper",
+      "number": 92,
+      "position": "C",
+      "seasonGoals": 4
+     },
+     "assists": [
+      {
+       "first": "Simon",
+       "last": "Edvinsson",
+       "name": "S. Edvinsson",
+       "number": 77,
+       "position": "D"
+      },
+      {
+       "first": "J.T.",
+       "last": "Compher",
+       "name": "J. Compher",
+       "number": 37,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-buf-kasper-scores-goal-against-colten-ellis-6410263138112",
+     "highlightId": 6410263138112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-763",
+     "side": "away",
+     "period": "2",
+     "clock": "18:11",
+     "timeRemaining": "01:49",
+     "x": 77,
+     "y": 0,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Emmitt",
+      "last": "Finnie",
+      "name": "E. Finnie",
+      "number": 58,
+      "position": "C",
+      "seasonGoals": 13
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 3,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-buf-finnie-scores-goal-against-colten-ellis-6410264315112",
+     "highlightId": 6410264315112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-909",
+     "side": "away",
+     "period": "3",
+     "clock": "09:34",
+     "timeRemaining": "10:26",
+     "x": -68,
+     "y": -21,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Lucas",
+      "last": "Raymond",
+      "name": "L. Raymond",
+      "number": 23,
+      "position": "L",
+      "seasonGoals": 16
+     },
+     "assists": [],
+     "goalie": {
+      "first": "Colten",
+      "last": "Ellis",
+      "name": "C. Ellis",
+      "number": 92,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/det-buf-raymond-scores-goal-against-colten-ellis-6410263851112",
+     "highlightId": 6410263851112,
+     "goalInGame": 2
+    },
+    {
+     "id": "2026020620-971",
+     "side": "home",
+     "period": "3",
+     "clock": "13:53",
+     "timeRemaining": "06:07",
+     "x": 85,
+     "y": -2,
+     "net": "R",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Zach",
+      "last": "Benson",
+      "name": "Z. Benson",
+      "number": 6,
+      "position": "L",
+      "seasonGoals": 14
+     },
+     "assists": [
+      {
+       "first": "Olen",
+       "last": "Zellweger",
+       "name": "O. Zellweger",
+       "number": 8,
+       "position": "D"
+      },
+      {
+       "first": "Josh",
+       "last": "Doan",
+       "name": "J. Doan",
+       "number": 91,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Michal",
+      "last": "Postava",
+      "name": "M. Postava",
+      "number": 35,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 4,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/det-buf-benson-scores-goal-against-michal-postava-6410264649112",
+     "highlightId": 6410264649112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-1024",
+     "side": "away",
+     "period": "3",
+     "clock": "18:02",
+     "timeRemaining": "01:58",
+     "x": -41,
+     "y": 36,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Andrew",
+      "last": "Copp",
+      "name": "A. Copp",
+      "number": 18,
+      "position": "C",
+      "seasonGoals": 9
+     },
+     "assists": [
+      {
+       "first": "Kirby",
+       "last": "Dach",
+       "name": "K. Dach",
+       "number": 17,
+       "position": "C"
+      },
+      {
+       "first": "Ben",
+       "last": "Chiarot",
+       "name": "B. Chiarot",
+       "number": 8,
+       "position": "D"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 5,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/det-buf-copp-scores-empty-net-goal-6410266200112",
+     "highlightId": 6410266200112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020620-1046",
+     "side": "away",
+     "period": "3",
+     "clock": "19:14",
+     "timeRemaining": "00:46",
+     "x": 1,
+     "y": 16,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EN",
+     "situation": "1560",
+     "scorer": {
+      "first": "Marco",
+      "last": "Kasper",
+      "name": "M. Kasper",
+      "number": 92,
+      "position": "C",
+      "seasonGoals": 5
+     },
+     "assists": [
+      {
+       "first": "Carter",
+       "last": "Mazur",
+       "name": "C. Mazur",
+       "number": 34,
+       "position": "L"
+      },
+      {
+       "first": "Moritz",
+       "last": "Seider",
+       "name": "M. Seider",
+       "number": 53,
+       "position": "D"
+      }
+     ],
+     "goalie": null,
+     "emptyNet": true,
+     "scoreAfter": {
+      "away": 6,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/det-buf-kasper-scores-empty-net-goal-6410265436112",
+     "highlightId": 6410265436112,
+     "goalInGame": 2
+    }
+   ]
+  },
+  {
+   "id": 2026020625,
+   "date": "2026-12-28",
+   "venue": "Rogers Arena",
+   "startTimeUTC": "2026-12-29T02:30:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "LAK",
+    "score": 1,
+    "sog": null
+   },
+   "home": {
+    "abbr": "VAN",
+    "score": 1,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020625-93",
+     "side": "away",
+     "period": "1",
+     "clock": "02:55",
+     "timeRemaining": "17:05",
+     "x": 80,
+     "y": -27,
+     "net": "R",
+     "shotType": "Slap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Artemi",
+      "last": "Panarin",
+      "name": "A. Panarin",
+      "number": 10,
+      "position": "L",
+      "seasonGoals": 15
+     },
+     "assists": [
+      {
+       "first": "Erik",
+       "last": "Gustafsson",
+       "name": "E. Gustafsson",
+       "number": 64,
+       "position": "D"
+      },
+      {
+       "first": "Adrian",
+       "last": "Kempe",
+       "name": "A. Kempe",
+       "number": 9,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Kevin",
+      "last": "Lankinen",
+      "name": "K. Lankinen",
+      "number": 32,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 0
+     },
+     "highlight": "https://nhl.com/video/lak-van-panarin-scores-goal-against-kevin-lankinen-6410265562112",
+     "highlightId": 6410265562112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020625-154",
+     "side": "home",
+     "period": "1",
+     "clock": "07:32",
+     "timeRemaining": "12:28",
+     "x": -53,
+     "y": -4,
+     "net": "L",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Liam",
+      "last": "Ohgren",
+      "name": "L. Ohgren",
+      "number": 92,
+      "position": "L",
+      "seasonGoals": 10
+     },
+     "assists": [
+      {
+       "first": "Brock",
+       "last": "Boeser",
+       "name": "B. Boeser",
+       "number": 6,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Anton",
+      "last": "Forsberg",
+      "name": "A. Forsberg",
+      "number": 31,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/lak-van-ohgren-scores-goal-against-anton-forsberg-6410266046112",
+     "highlightId": 6410266046112,
      "goalInGame": null
     }
    ]
