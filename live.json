@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-29T10:51:38+00:00",
+  "generated": "2026-12-29T18:19:57+00:00",
   "games": 7,
   "goals": 44,
   "live": 0
@@ -1062,7 +1062,7 @@
    "home": {
     "abbr": "WSH",
     "score": 4,
-    "sog": 30
+    "sog": 31
    },
    "finalPeriod": "REG",
    "goals": [
@@ -1381,7 +1381,7 @@
    "home": {
     "abbr": "CAR",
     "score": 6,
-    "sog": 31
+    "sog": 32
    },
    "finalPeriod": "REG",
    "goals": [
