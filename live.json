@@ -6,7 +6,7 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2026-12-31T11:41:26+00:00",
+  "generated": "2026-12-31T18:59:57+00:00",
   "games": 5,
   "goals": 31,
   "live": 0
@@ -828,12 +828,12 @@
    "away": {
     "abbr": "EDM",
     "score": 4,
-    "sog": 28
+    "sog": 29
    },
    "home": {
     "abbr": "BOS",
     "score": 1,
-    "sog": 28
+    "sog": 29
    },
    "finalPeriod": "REG",
    "goals": [
