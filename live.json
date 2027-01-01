@@ -6,10 +6,10 @@
   ],
   "season": "20262027",
   "source": "NHL official play-by-play (api-web.nhle.com)",
-  "generated": "2027-01-01T05:36:20+00:00",
-  "games": 8,
-  "goals": 58,
-  "live": 0
+  "generated": "2027-01-01T21:02:55+00:00",
+  "games": 10,
+  "goals": 63,
+  "live": 2
  },
  "games": [
   {
@@ -3055,6 +3055,298 @@
      "goalInGame": 2
     }
    ]
+  },
+  {
+   "id": 2026020650,
+   "date": "2027-01-01",
+   "venue": "Bridgestone Arena",
+   "startTimeUTC": "2027-01-01T19:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "FLA",
+    "score": 2,
+    "sog": null
+   },
+   "home": {
+    "abbr": "NSH",
+    "score": 3,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": [
+    {
+     "id": "2026020650-151",
+     "side": "home",
+     "period": "1",
+     "clock": "03:27",
+     "timeRemaining": "16:33",
+     "x": 81,
+     "y": 6,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Vitali",
+      "last": "Pinchuk",
+      "name": "V. Pinchuk",
+      "number": 51,
+      "position": "C",
+      "seasonGoals": 2
+     },
+     "assists": [
+      {
+       "first": "Reid",
+       "last": "Schaefer",
+       "name": "R. Schaefer",
+       "number": 49,
+       "position": "L"
+      },
+      {
+       "first": "Nino",
+       "last": "Niederreiter",
+       "name": "N. Niederreiter",
+       "number": 28,
+       "position": "R"
+      }
+     ],
+     "goalie": {
+      "first": "Akira",
+      "last": "Schmid",
+      "name": "A. Schmid",
+      "number": 40,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 0,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/fla-nsh-pinchuk-scores-goal-against-akira-schmid-6410384581112",
+     "highlightId": 6410384581112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020650-103",
+     "side": "away",
+     "period": "1",
+     "clock": "03:44",
+     "timeRemaining": "16:16",
+     "x": -69,
+     "y": 16,
+     "net": "L",
+     "shotType": "Snap shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Carter",
+      "last": "Verhaeghe",
+      "name": "C. Verhaeghe",
+      "number": 23,
+      "position": "C",
+      "seasonGoals": 17
+     },
+     "assists": [
+      {
+       "first": "Matthew",
+       "last": "Tkachuk",
+       "name": "M. Tkachuk",
+       "number": 19,
+       "position": "L"
+      },
+      {
+       "first": "Niko",
+       "last": "Mikkola",
+       "name": "N. Mikkola",
+       "number": 77,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Justus",
+      "last": "Annunen",
+      "name": "J. Annunen",
+      "number": 29,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 1
+     },
+     "highlight": "https://nhl.com/video/fla-nsh-verhaeghe-scores-goal-against-justus-annunen-6410383328112",
+     "highlightId": 6410383328112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020650-120",
+     "side": "home",
+     "period": "1",
+     "clock": "05:01",
+     "timeRemaining": "14:59",
+     "x": 77,
+     "y": -6,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Nils",
+      "last": "Hoglander",
+      "name": "N. Hoglander",
+      "number": 21,
+      "position": "L",
+      "seasonGoals": 8
+     },
+     "assists": [
+      {
+       "first": "Shane",
+       "last": "Wright",
+       "name": "S. Wright",
+       "number": 15,
+       "position": "C"
+      },
+      {
+       "first": "Jayden",
+       "last": "Struble",
+       "name": "J. Struble",
+       "number": 3,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Akira",
+      "last": "Schmid",
+      "name": "A. Schmid",
+      "number": 40,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 1,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/fla-nsh-hoglander-scores-goal-against-akira-schmid-6410385185112",
+     "highlightId": 6410385185112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020650-271",
+     "side": "away",
+     "period": "1",
+     "clock": "12:10",
+     "timeRemaining": "07:50",
+     "x": -82,
+     "y": 2,
+     "net": "L",
+     "shotType": "Tip-in",
+     "strength": "EV",
+     "situation": "1551",
+     "scorer": {
+      "first": "Anton",
+      "last": "Lundell",
+      "name": "A. Lundell",
+      "number": 15,
+      "position": "C",
+      "seasonGoals": 12
+     },
+     "assists": [
+      {
+       "first": "Brad",
+       "last": "Marchand",
+       "name": "B. Marchand",
+       "number": 63,
+       "position": "L"
+      }
+     ],
+     "goalie": {
+      "first": "Justus",
+      "last": "Annunen",
+      "name": "J. Annunen",
+      "number": 29,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 2
+     },
+     "highlight": "https://nhl.com/video/fla-nsh-lundell-scores-goal-against-justus-annunen-6410384103112",
+     "highlightId": 6410384103112,
+     "goalInGame": null
+    },
+    {
+     "id": "2026020650-382",
+     "side": "home",
+     "period": "1",
+     "clock": "19:53",
+     "timeRemaining": "00:07",
+     "x": 78,
+     "y": -3,
+     "net": "R",
+     "shotType": "Wrist shot",
+     "strength": "PP",
+     "situation": "1451",
+     "scorer": {
+      "first": "Alexander",
+      "last": "Kerfoot",
+      "name": "A. Kerfoot",
+      "number": 14,
+      "position": "C",
+      "seasonGoals": 6
+     },
+     "assists": [
+      {
+       "first": "Filip",
+       "last": "Forsberg",
+       "name": "F. Forsberg",
+       "number": 9,
+       "position": "L"
+      },
+      {
+       "first": "Roman",
+       "last": "Josi",
+       "name": "R. Josi",
+       "number": 59,
+       "position": "D"
+      }
+     ],
+     "goalie": {
+      "first": "Akira",
+      "last": "Schmid",
+      "name": "A. Schmid",
+      "number": 40,
+      "position": "G"
+     },
+     "emptyNet": false,
+     "scoreAfter": {
+      "away": 2,
+      "home": 3
+     },
+     "highlight": "https://nhl.com/video/fla-nsh-kerfoot-scores-ppg-against-akira-schmid-6410385780112",
+     "highlightId": 6410385780112,
+     "goalInGame": null
+    }
+   ]
+  },
+  {
+   "id": 2026020651,
+   "date": "2027-01-01",
+   "venue": "United Center",
+   "startTimeUTC": "2027-01-01T20:00:00Z",
+   "state": "LIVE",
+   "away": {
+    "abbr": "BOS",
+    "score": 0,
+    "sog": null
+   },
+   "home": {
+    "abbr": "CHI",
+    "score": 0,
+    "sog": null
+   },
+   "finalPeriod": "REG",
+   "goals": []
   }
  ]
 }
